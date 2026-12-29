@@ -1,0 +1,63 @@
+{
+  "IO": {
+    "default": "{{message}}",
+    "fileLocked": "文件正被其他进程占用。请关闭英雄联盟后重试。"
+  },
+  "SERIALIZATION": {
+    "default": "{{message}}"
+  },
+  "MODPKG": {
+    "default": "{{message}}"
+  },
+  "LEAGUE_NOT_FOUND": {
+    "default": "未找到英雄联盟安装目录"
+  },
+  "INVALID_PATH": {
+    "default": "路径无效（{{path}}）"
+  },
+  "MOD_NOT_FOUND": {
+    "default": "未找到模组（{{modId}}）"
+  },
+  "VALIDATION_FAILED": {
+    "default": "{{message}}"
+  },
+  "INTERNAL_STATE": {
+    "default": "{{message}}"
+  },
+  "MUTEX_LOCK_FAILED": {
+    "default": "无法获取互斥锁"
+  },
+  "UNKNOWN": {
+    "default": "{{message}}"
+  },
+  "FANTOME": {
+    "default": "{{message}}"
+  },
+  "WAD": {
+    "default": "{{message}}"
+  },
+  "PATCHER_RUNNING": {
+    "default": "修改模组前请先停止加载器"
+  },
+  "ZIP": {
+    "default": "{{message}}"
+  },
+  "AUTH": {
+    "default": "{{message}}"
+  },
+  "NETWORK": {
+    "default": "{{message}}"
+  },
+  "REPAIR": {
+    "default": "{{message}}"
+  },
+  "NOT_A_LAUNCHER_GAME": {
+    "default": "此模组适用于其他游戏，请前往网站下载。"
+  },
+  "ADULT_LOGIN_REQUIRED": {
+    "default": "此模组仅限成人。请登录并确认已满 18 岁后再下载。"
+  },
+  "ADULT_CONFIRMATION_REQUIRED": {
+    "default": "此模组仅限成人。请确认已满 18 岁后再下载。"
+  }
+}

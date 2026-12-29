@@ -1,0 +1,63 @@
+{
+  "IO": {
+    "default": "{{message}}",
+    "fileLocked": "檔案正被其他程序佔用。請關閉英雄聯盟後再試一次。"
+  },
+  "SERIALIZATION": {
+    "default": "{{message}}"
+  },
+  "MODPKG": {
+    "default": "{{message}}"
+  },
+  "LEAGUE_NOT_FOUND": {
+    "default": "未找到英雄聯盟安裝目錄"
+  },
+  "INVALID_PATH": {
+    "default": "路徑無效（{{path}}）"
+  },
+  "MOD_NOT_FOUND": {
+    "default": "未找到模組（{{modId}}）"
+  },
+  "VALIDATION_FAILED": {
+    "default": "{{message}}"
+  },
+  "INTERNAL_STATE": {
+    "default": "{{message}}"
+  },
+  "MUTEX_LOCK_FAILED": {
+    "default": "無法獲取互斥鎖"
+  },
+  "UNKNOWN": {
+    "default": "{{message}}"
+  },
+  "FANTOME": {
+    "default": "{{message}}"
+  },
+  "WAD": {
+    "default": "{{message}}"
+  },
+  "PATCHER_RUNNING": {
+    "default": "修改模組前請先停止載入器"
+  },
+  "ZIP": {
+    "default": "{{message}}"
+  },
+  "AUTH": {
+    "default": "{{message}}"
+  },
+  "NETWORK": {
+    "default": "{{message}}"
+  },
+  "REPAIR": {
+    "default": "{{message}}"
+  },
+  "NOT_A_LAUNCHER_GAME": {
+    "default": "此模組適用於其他遊戲，請前往網站下載。"
+  },
+  "ADULT_LOGIN_REQUIRED": {
+    "default": "此模組僅限成人。請登入並確認已滿 18 歲後再下載。"
+  },
+  "ADULT_CONFIRMATION_REQUIRED": {
+    "default": "此模組僅限成人。請確認已滿 18 歲後再下載。"
+  }
+}

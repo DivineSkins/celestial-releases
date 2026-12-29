@@ -1,0 +1,128 @@
+{
+  "gate": {
+    "title": "直接下載造型 · ",
+    "titleAccent": "Celestial",
+    "description": "在啟動器中找到喜歡的造型，一鍵安裝，無需開啟網站或拖動檔案。",
+    "features": {
+      "catalog": {
+        "title": "完整目錄，盡在啟動器",
+        "desc": "在 Celestial 中瀏覽 Divine Skins 的全部造型。"
+      },
+      "oneClick": {
+        "title": "一鍵安裝",
+        "desc": "選擇造型，點選一次即可在遊戲中使用。"
+      },
+      "autoUpdate": {
+        "title": "遊戲更新後自動更新",
+        "desc": "遊戲更新導致造型失效時，會自動重新下載。"
+      }
+    },
+    "cta": "開通 Divine+",
+    "signIn": "登入",
+    "signInHint": "已有 Divine+？登入即可解鎖商店。"
+  },
+  "toolbar": {
+    "searchPlaceholder": "搜尋造型…",
+    "sortPrefix": "排序方式",
+    "categoryPrefix": "分類",
+    "adultPrefix": "成人模組（18+）",
+    "adultShow": "顯示",
+    "adultHide": "隱藏",
+    "viewPrefix": "檢視",
+    "hideInstalled": "隱藏已安裝項",
+    "gridView": "網格",
+    "listView": "清單"
+  },
+  "sort": {
+    "latest": "最新",
+    "relevance": "相關度",
+    "trending": "熱門",
+    "oldest": "最早",
+    "recentlyUpdated": "最近更新",
+    "mostViews": "瀏覽最多",
+    "mostDownloads": "下載最多"
+  },
+  "filters": {
+    "toggle": "篩選",
+    "clear": "清除篩選條件",
+    "close": "關閉篩選",
+    "champion": "英雄",
+    "championSearch": "搜尋英雄…",
+    "championAny": "不限英雄",
+    "theme": "主題",
+    "themeAny": "不限主題",
+    "features": "特色",
+    "colors": "顏色",
+    "none": "暫無可用選項"
+  },
+  "categories": {
+    "all": "全部分類",
+    "customSkin": "自訂造型",
+    "chroma": "炫彩造型",
+    "vfx": "視覺特效",
+    "sfx": "音效",
+    "hud": "遊戲介面（HUD）",
+    "map": "地圖",
+    "other": "其他"
+  },
+  "card": {
+    "installed": "已安裝",
+    "install": "安裝",
+    "versions": "版本",
+    "trending": "熱門"
+  },
+  "adult": {
+    "badge": "18+",
+    "categories": {
+      "NUDITY": "裸露",
+      "PARTIAL_NUDITY": "部分裸露",
+      "REVEALING_OUTFITS": "暴露服飾",
+      "SEXUAL_THEMES": "性主題",
+      "GORE": "血腥",
+      "DISTURBING": "令人不適"
+    }
+  },
+  "states": {
+    "retry": "再試一次",
+    "loading": "正在載入…",
+    "errorTitle": "載入造型失敗",
+    "errorDescription": "請檢查網路連線後再試一次。",
+    "emptyTitle": "未找到造型",
+    "emptySearchHint": "試試其他關鍵詞",
+    "emptyDefaultHint": "暫無可用造型",
+    "clearSearch": "清除搜尋"
+  },
+  "pagination": {
+    "firstPage": "第一頁",
+    "previousPage": "上一頁",
+    "nextPage": "下一頁",
+    "lastPage": "最後一頁"
+  },
+  "install": {
+    "successToast": "已安裝「{{skinName}}」",
+    "successFallback": "造型",
+    "errorToast": "安裝「{{skinName}}」失敗",
+    "errorFallback": "造型",
+    "unknownError": "未知錯誤"
+  },
+  "compat": {
+    "degradedTitle": "部分模組暫時無法使用",
+    "degradedBody": "最近的遊戲更新導致部分模組失效，正在修復中。",
+    "blockedTitle": "模組暫時無法使用",
+    "blockedBody": "遊戲更新導致模組無法載入。修復後即可恢復安裝。"
+  },
+  "detail": {
+    "close": "關閉",
+    "install": "安裝",
+    "installed": "已安裝",
+    "installing": "正在安裝",
+    "noData": "暫無詳細資訊。"
+  },
+  "release": {
+    "version": "版本 {{version}}",
+    "updated": "更新於 {{date}}",
+    "changelogHeading": "更新紀錄",
+    "variantLabel": "變體",
+    "variantsHeading": "變體"
+  }
+}

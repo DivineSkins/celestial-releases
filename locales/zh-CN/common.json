@@ -1,0 +1,199 @@
+{
+  "actions": {
+    "save": "保存",
+    "cancel": "取消",
+    "confirm": "确认",
+    "delete": "删除",
+    "close": "关闭",
+    "back": "返回",
+    "next": "下一步",
+    "search": "搜索",
+    "retry": "重试"
+  },
+  "status": {
+    "loading": "正在加载…",
+    "error": "出错了",
+    "success": "操作成功",
+    "noResults": "未找到结果"
+  },
+  "nav": {
+    "home": "首页",
+    "installedSkins": "已安装皮肤",
+    "browseSkins": "浏览皮肤",
+    "browseStore": "浏览商店",
+    "creatorHub": "创作中心",
+    "community": "社区",
+    "settings": "设置"
+  },
+  "titlebar": {
+    "appName": "Celestial",
+    "signIn": "登录",
+    "signOut": "退出登录",
+    "divinePlusBadge": "Divine+",
+    "minimize": "最小化",
+    "fullscreen": "全屏",
+    "close": "关闭",
+    "notifications": "通知"
+  },
+  "download": {
+    "fetchingUrl": "正在准备…",
+    "downloading": "正在下载…",
+    "extracting": "正在解压…",
+    "registering": "正在安装…",
+    "optimizing": "正在优化…",
+    "complete": "已安装"
+  },
+  "statusBar": {
+    "version": "v1.0.0",
+    "ready": "就绪"
+  },
+  "community": {
+    "commonIssues": "常见问题排查",
+    "faq": "常见问答",
+    "getHelpOnDiscord": "在 Discord 上求助",
+    "suggestFeature": "建议新功能",
+    "patchNotes": "更新公告",
+    "browseMods": "浏览模组",
+    "instagram": "Instagram",
+    "discord": "Discord",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "version": "v{{version}}"
+  },
+  "notifications": {
+    "title": "通知",
+    "markAllRead": "全部标为已读",
+    "clearAll": "全部清除",
+    "empty": "暂无通知",
+    "time": {
+      "justNow": "刚刚",
+      "minutesAgo": "{{count}} 分钟前",
+      "hoursAgo": "{{count}} 小时前",
+      "daysAgo": "{{count}} 天前"
+    }
+  },
+  "releases": {
+    "whatsNew": "更新内容",
+    "whatsNewTitle": "{{name}} 的更新内容",
+    "version": "版本 {{version}}",
+    "notes": "说明",
+    "tags": {
+      "added": "新增",
+      "fixed": "修复",
+      "changed": "变更",
+      "removed": "移除",
+      "improved": "改进"
+    }
+  },
+  "toasts": {
+    "skinInstalled": "皮肤已安装",
+    "skinAddedToLibrary": "已将「{{name}}」添加到皮肤库。",
+    "skinInstallFailed": "安装失败",
+    "batchInstallStarted": "正在安装 {{total}} 个模组",
+    "batchInstallStartedMessage": "正在下载你在网站上选择的模组，可在这里查看进度。",
+    "batchInstallDoneMessage": "已安装 {{completed}} 个模组，共 {{total}} 个。",
+    "batchInstallDoneFailures": "已安装 {{completed}} 个，{{failed}} 个失败。请查看日志或从网站重试。",
+    "skinUpdated": "皮肤已更新",
+    "skinUpdatedMessage": "「{{name}}」已更新到最新版本。",
+    "modUpdatedTo": "已更新到 {{version}}",
+    "modUpdatedMessage": "「{{name}}」已自动更新。",
+    "killLeague": "强制关闭游戏",
+    "killLeagueFailed": "强制关闭游戏失败",
+    "leagueClosedRebuilding": "游戏已关闭，正在重建替换资源…",
+    "reloadingMods": "正在重新加载模组…",
+    "patcherFailed": "加载器运行失败",
+    "reconnecting": "正在重新连接对局…",
+    "reconnectFailed": "重新连接失败",
+    "noskinOutdated": "NoSkin 已过期",
+    "noskinOutdatedMessage": "游戏文件已更改，请点击「禁用皮肤」重新生成",
+    "noskinNeedsUpdate": "NoSkin 需要更新",
+    "noskinNeedsUpdateMessage": "英雄联盟已更新。请重新生成 NoSkin，以免游戏崩溃。",
+    "noskinUpdate": "更新",
+    "backupCacheLarge": "备份缓存占用较多空间",
+    "backupCacheLargeMessage": "模组备份已占用 {{size}} GB 磁盘空间。",
+    "backupCacheAction": "管理",
+    "batchSkippedAdult_one": "已跳过 1 个仅限成人的模组。",
+    "batchSkippedAdult_other": "已跳过 {{count}} 个仅限成人的模组。"
+  },
+  "adultGate": {
+    "title_one": "成人模组（18+）",
+    "title_other": "成人模组（18+）",
+    "loginRequired_one": "此模组仅限成人。请登录并确认已满 18 岁后再下载。",
+    "loginRequired_other": "这些模组仅限成人。请登录并确认已满 18 岁后再下载。",
+    "confirmationRequired_one": "此模组仅限成人。请确认已满 18 岁后再下载。",
+    "confirmationRequired_other": "这些模组仅限成人。请确认已满 18 岁后再下载。",
+    "signIn": "登录",
+    "confirm": "我已满 18 岁",
+    "cancel": "取消",
+    "updatesHeld_one": "1 个成人模组有更新",
+    "updatesHeld_other": "{{count}} 个成人模组有更新",
+    "update": "更新",
+    "retryPartial": "共 {{total}} 个模组，已安装 {{completed}} 个，{{failed}} 个失败。"
+  },
+  "auth": {
+    "welcomeBack": "欢迎回来",
+    "signInSubtitle": "请输入账号信息登录。",
+    "emailLabel": "电子邮箱",
+    "passwordLabel": "密码",
+    "signInButton": "登录",
+    "signingIn": "正在登录…",
+    "orContinueWith": "或使用以下方式登录",
+    "google": "Google",
+    "discord": "Discord",
+    "noAccount": "还没有账号？",
+    "signUp": "注册",
+    "errors": {
+      "emptyFields": "请输入邮箱和密码。",
+      "networkError": "无法连接服务器。你仍可离线使用启动器。如问题持续，请前往 Discord 查看最新消息。",
+      "genericError": "发生意外错误，请稍后重试。"
+    }
+  },
+  "selection": {
+    "enter": "选择",
+    "exit": "退出选择",
+    "selectedCount_one": "已选择 {{count}} 项",
+    "selectedCount_other": "已选择 {{count}} 项",
+    "selectAll": "全选（{{count}}）",
+    "clear": "清除",
+    "enable": "启用",
+    "disable": "禁用",
+    "moveTo": "移动到",
+    "newFolder": "新建文件夹…",
+    "newFolderPlaceholder": "文件夹名称",
+    "removeFromFolder": "移出文件夹",
+    "export": "导出",
+    "exporting": "正在导出 {{completed}}/{{total}}",
+    "delete": "删除",
+    "deleteBlockedBuilding": "请等待替换资源构建完成",
+    "hotkeys": "按 Esc 退出 · Ctrl+A 全选 · Delete 删除",
+    "toasts": {
+      "enabled_one": "已启用 {{count}} 款皮肤",
+      "enabled_other": "已启用 {{count}} 款皮肤",
+      "disabled_one": "已禁用 {{count}} 款皮肤",
+      "disabled_other": "已禁用 {{count}} 款皮肤",
+      "moved_one": "已移动 {{count}} 款皮肤",
+      "moved_other": "已移动 {{count}} 款皮肤",
+      "deleted_one": "已删除 {{count}} 款皮肤",
+      "deleted_other": "已删除 {{count}} 款皮肤",
+      "deletedWithFailures": "已删除 {{deleted}} 项 · {{failed}} 项失败",
+      "fileInUse": "部分文件正被其他程序使用。请关闭相应程序后重试。",
+      "actionFailed": "操作失败",
+      "createFolderFailed": "创建文件夹失败",
+      "skippedBroken_one": "已跳过 {{count}} 款可能导致游戏崩溃的皮肤。请在皮肤卡片上单独启用以查看原因。",
+      "skippedBroken_other": "已跳过 {{count}} 款可能导致游戏崩溃的皮肤。请在皮肤卡片上单独启用以查看原因。",
+      "conflictsTitle_one": "有 {{count}} 款皮肤与已启用的其他皮肤冲突",
+      "conflictsTitle_other": "有 {{count}} 款皮肤与已启用的其他皮肤冲突",
+      "conflictsMessage": "每个游戏文件只能应用一款皮肤。涉及的皮肤有 {{names}}"
+    }
+  },
+  "macBeta": {
+    "title": "Mac 版 Celestial 正在测试中",
+    "lead": "Mac 版刚刚推出。",
+    "body": "它的工作方式与 Windows 版基本相同，预计不会有重大问题，但测试还不够充分。",
+    "features": "部分 Windows 功能暂未在 Mac 上提供。完整列表见「设置」中的「Mac 与 Windows 的区别」。",
+    "risk": "自定义皮肤仅改变本机显示的外观。它们仍属第三方模组，测试版无法保证账号安全。继续使用即表示你接受相关风险，包括可能被封号。",
+    "help": "发现异常？请到 Discord 告诉我们。",
+    "accept": "接受并继续",
+    "quit": "退出 Celestial"
+  }
+}

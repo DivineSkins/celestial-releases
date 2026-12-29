@@ -1,0 +1,99 @@
+{
+  "page": {
+    "title": "診斷",
+    "lastRun": "· 上次運行於 {{time}}",
+    "copy": "複製",
+    "copyTitle": "複製報告",
+    "rerun": "重新執行",
+    "running": "執行中",
+    "intro": "查詢造型套用速度慢或載入失敗的原因。只有在你點選按鈕並通過使用者帳戶控制（UAC）確認後，Celestial 才會執行更改。",
+    "failed": "診斷失敗。錯誤訊息為 {{error}}",
+    "attribution": "診斷介面設計與邏輯參考自"
+  },
+  "counts": {
+    "issues": "問題",
+    "warnings": "警告",
+    "passing": "通過",
+    "info": "資訊"
+  },
+  "severity": {
+    "ok": "確定",
+    "info": "資訊",
+    "warn": "警告",
+    "bad": "異常"
+  },
+  "categories": {
+    "system": {
+      "title": "系統",
+      "description": "Windows 版本、UAC、長路徑支援"
+    },
+    "manager": {
+      "title": "Celestial",
+      "description": "啟動器權限及衝突的相容性旗標"
+    },
+    "league": {
+      "title": "英雄聯盟安裝情況",
+      "description": "安裝路徑、寫入權限、相容性旗標"
+    },
+    "patcher": {
+      "title": "載入器",
+      "description": "DLL 檔案是否存在及鎖定狀態"
+    },
+    "storage": {
+      "title": "模組儲存",
+      "description": "儲存路徑、可用空間"
+    }
+  },
+  "check": {
+    "copy": "複製",
+    "fixCommandLabel": "修復命令（以系統管理員身份執行）",
+    "openElevatedTerminal": "開啟系統管理員終端"
+  },
+  "adminModal": {
+    "title": "英雄聯盟正以系統管理員身份執行",
+    "subtitle": "解決此問題後才能套用造型",
+    "body": "英雄聯盟以系統管理員身份執行，而 Celestial 使用普通權限，導致遊戲內無法載入造型。",
+    "recommendedLabel": "推薦做法",
+    "recommended": "執行診斷。此問題通常與遊戲殘留的「以系統管理員身份執行」相容性選項有關。診斷會偵測此設定並提供修復命令。",
+    "alternative": "也可以關閉「以系統管理員身份執行」後重新啟動遊戲。通常無需系統管理員權限。請檢查本次會話中 Celestial 與遊戲的權限是否一致。",
+    "close": "關閉",
+    "restartAsAdmin": "以系統管理員身份重新啟動",
+    "restarting": "正在重新啟動…",
+    "runDiagnostics": "執行診斷"
+  },
+  "installMismatch": {
+    "title": "目前執行的遊戲來自另一個安裝目錄",
+    "subtitle": "為一個安裝目錄建置的模組可能導致另一個目錄中的遊戲啟動時當機。",
+    "gameRunsFrom": "正在執行的遊戲來自",
+    "celestialUses": "Celestial 目前使用的安裝目錄",
+    "explainer": "模組使用第二個目錄的檔案建置。從第一個目錄啟動的遊戲會載入兩套不一致的檔案，隨後直接退出，不顯示錯誤。",
+    "keep": "保留 {{patchline}}",
+    "switch": "切換到此安裝目錄",
+    "switching": "正在切換…",
+    "switchedTitle": "已切換英雄聯盟安裝目錄",
+    "switchFailedTitle": "無法切換安裝目錄",
+    "rebuildFailedTitle": "已切換，但原快取仍在",
+    "rebuildFailedBody": "啟動載入器前請先在設定中清除快取。",
+    "patchlineLive": "正式服",
+    "patchlinePbe": "測試服（PBE）"
+  },
+  "patcherIntegrityModal": {
+    "title": "Celestial 檔案已損壞",
+    "subtitle": "重新安裝前可能無法套用造型",
+    "bodyMissing": "一個或多個載入器檔案缺失，可能已被安全軟體移除或隔離。",
+    "bodyHashMismatch": "Celestial 檔案已過期或損壞，通常是因為更新中斷。",
+    "filesHeading": "載入器檔案",
+    "statusPresent": "存在",
+    "statusMissing": "缺失",
+    "statusCorrupted": "已損壞",
+    "fixHeading": "如何解決並避免再次發生",
+    "fixStep1": "開啟「Windows 安全中心」→「病毒和威脅防護」→「保護歷史記錄」，檢視與 Celestial 檔案有關的記錄。",
+    "fixStep2": "請核對檔案來源和安全警告詳情。若無法確認檔案安全，請保持隔離並聯絡客服人員。",
+    "fixStep3": "如果檔案仍然缺失，請先確認安裝包來源與數位簽章，再重新安裝 Celestial。",
+    "recommended": "如果安全軟體反覆移除這些檔案，請將偵測結果提供給客服人員核查。",
+    "discordHelp": "仍未解決？請到我們的 Discord 求助",
+    "reinstall": "重新安裝 Celestial",
+    "runDiagnostics": "執行診斷",
+    "close": "關閉"
+  }
+}

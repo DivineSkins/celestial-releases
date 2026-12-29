@@ -1,0 +1,729 @@
+{
+  "title": "設定",
+  "loading": "正在載入設定…",
+  "searchPlaceholder": "搜尋設定",
+  "tabs": {
+    "general": "一般",
+    "performance": "最佳化",
+    "import": "匯入",
+    "patching": "修補程式載入",
+    "paths": "路徑設定",
+    "appearance": "外觀",
+    "cacheStorage": "快取儲存",
+    "hardRefresh": "強制重新整理",
+    "creatorHub": "創作中心",
+    "leagueOverlay": "遊戲內浮動視窗",
+    "storageSupport": "儲存與支援",
+    "macVersion": "Mac 與 Windows 的區別"
+  },
+  "general": {
+    "title": "一般設定",
+    "description": "設定應用程式的基本選項和執行方式。",
+    "language": {
+      "label": "語言",
+      "description": "選擇 Celestial 的顯示語言。"
+    },
+    "collapseSidebar": {
+      "label": "收合側邊欄",
+      "description": "將側邊欄按鈕移到頂端列。"
+    },
+    "discordRpc": {
+      "label": "啟用 Discord 動態狀態",
+      "description": "讓 Discord 好友看到你正在使用 Celestial。"
+    },
+    "champSelectOverlay": {
+      "label": "選角浮動視窗",
+      "description": "英雄選擇階段顯示造型選擇浮動視窗。"
+    },
+    "minimizeToTray": {
+      "label": "最小化到系統匣",
+      "description": "將 Celestial 隱藏到時鐘旁的系統匣，不在工作列顯示。"
+    },
+    "launchOnStartup": {
+      "label": "開機啟動",
+      "description": "開機時自動開啟 Celestial。"
+    },
+    "startInTray": {
+      "label": "啟動時隱藏到系統匣",
+      "description": "開機啟動 Celestial 時隱藏到時鐘旁，不彈出主視窗。",
+      "requiresAutostart": "請先開啟「開機啟動」。"
+    },
+    "copyLogs": {
+      "title": "將記錄檔複製到剪貼簿",
+      "description": "複製應用程式記錄檔以排查問題。",
+      "success": "記錄檔已複製到剪貼簿！",
+      "error": "複製記錄檔失敗",
+      "copying": "正在複製…",
+      "button": "複製記錄檔"
+    },
+    "setupWizard": {
+      "title": "設定精靈",
+      "description": "重新進行首次設定。",
+      "button": "重新執行",
+      "rerun": "重新執行設定精靈"
+    },
+    "wadBlocklist": {
+      "label": "WAD 排除清單",
+      "description": "列出禁止 Celestial 更改的遊戲檔案。僅在客服人員要求時新增。",
+      "placeholder": "例如 Aatrox.wad.client",
+      "add": "新增",
+      "empty": "未排除任何 WAD 檔案"
+    },
+    "sections": {
+      "app": "應用程式",
+      "startup": "啟動與系統匣",
+      "performance": "效能",
+      "notifications": "通知",
+      "localization": {
+        "title": "本地化",
+        "description": "語言和地區格式。"
+      },
+      "window": {
+        "title": "視窗行為",
+        "description": "關閉或最小化啟動器時的行為。"
+      },
+      "integrations": {
+        "title": "整合",
+        "description": "外部服務和浮動視窗。"
+      },
+      "troubleshooting": {
+        "title": "疑難排解",
+        "description": "診斷與恢復工具。"
+      },
+      "patching": {
+        "title": "修補程式載入",
+        "description": "替換資源與 WAD 選項。"
+      }
+    },
+    "experimental": "實驗性功能",
+    "openLogs": {
+      "title": "開啟記錄檔資料夾",
+      "description": "開啟存放 Celestial 記錄檔的資料夾。客服人員可能需要這些記錄檔。",
+      "error": "無法開啟記錄檔資料夾。",
+      "button": "開啟",
+      "opening": "正在開啟…"
+    },
+    "disableCrashWarn": {
+      "title": "關閉當機警告？",
+      "body": "英雄聯盟當機通常意味著某個模組有問題。關閉後將不再收到當機提醒，更難判斷需要修復哪個模組。"
+    },
+    "disableUpdateWarn": {
+      "title": "關閉更新提醒？",
+      "body": "關閉後，英雄聯盟更新時將不再提醒。每次更新後都要從頭重建替換資源，首次載入會比較慢。"
+    },
+    "fastLoading": {
+      "description": "幾乎瞬間就能準備好造型，磁碟佔用極少。此功能仍在測試中。"
+    },
+    "toastNotifications": {
+      "description": "用小浮動視窗顯示載入器目前的操作。"
+    },
+    "crashWarning": {
+      "description": "英雄聯盟當機時提醒我。當機通常由異常造型引起。"
+    },
+    "gameUpdateNotice": {
+      "description": "遊戲更新導致下次載入變慢時提醒我。"
+    }
+  },
+  "performance": {
+    "title": "最佳化",
+    "description": "最佳化渲染，減少資源佔用。",
+    "disableChampionIcons": {
+      "label": "停用英雄圖示",
+      "description": "隱藏卡片上的英雄圖示。"
+    },
+    "skipConflictCheck": {
+      "label": "略過衝突檢查",
+      "description": "當兩個模組更改同一檔案時，不再詢問如何處理。"
+    },
+    "disableWarn": {
+      "agree": "仍要關閉"
+    },
+    "disableOptimizeWarn": {
+      "title": "關閉匯入最佳化？",
+      "body": "匯入最佳化能減小資源體積，加快載入。關閉後替換資源會變大。"
+    },
+    "disableCheckWarn": {
+      "title": "關閉匯入檢查？",
+      "body": "匯入有問題的模組時會發出警告。關閉後這些模組將不會被標記。"
+    },
+    "disableRepairWarn": {
+      "title": "關閉匯入修復？",
+      "body": "匯入時自動修復有問題的造型。關閉後需要逐一手動修復。"
+    },
+    "hpBarWarn": {
+      "title": "更改血條參數？",
+      "agree": "仍要更改",
+      "body": "Riot 預設使用 12。其他值會導致所有英雄造型的血條異常。請僅在明確瞭解後果時更改。"
+    },
+    "lowEndMode": {
+      "description": "減少特效，隱藏造型圖片並停用 GIF 動畫。"
+    },
+    "reduceEffects": {
+      "description": "減少動畫和視覺特效，隱藏造型圖片並停止播放 GIF。"
+    },
+    "autoPruneCascadeOnImport": {
+      "description": "移除模組中與遊戲原檔案相同的檔案，加快造型載入。"
+    },
+    "checkModsForIssues": {
+      "description": "標記可能導致遊戲當機的新模組。"
+    },
+    "repairModsOnImport": {
+      "description": "新增模組時自動修復問題。"
+    },
+    "autoFixHpBar": {
+      "description": "修復英雄頭頂的異常血條。"
+    },
+    "autoFixVoiceover": {
+      "description": "恢復造型缺失的語音台詞。"
+    },
+    "autoFixGear": {
+      "description": "修復可能導致遊戲當機的可切換裝備。"
+    },
+    "autoFixVfx": {
+      "description": "恢復缺失的技能特效。"
+    },
+    "autoFixTextures": {
+      "description": "讓舊版造型的貼圖和模型繼續正常顯示。"
+    },
+    "autoFixRelocateBins": {
+      "description": "將舊版造型檔案移到遊戲目前讀取的位置。"
+    },
+    "autoFixNukeChampBin": {
+      "description": "使用目前遊戲版本的英雄資料。"
+    }
+  },
+  "import": {
+    "sections": {
+      "checks": "檢查",
+      "autoFixes": "自動修復"
+    },
+    "repairNeedsCheck": "請先開啟「檢查模組問題」。"
+  },
+  "patching": {
+    "sections": {
+      "method": "載入方式",
+      "conflicts": "衝突"
+    }
+  },
+  "paths": {
+    "title": "路徑設定",
+    "description": "設定英雄聯盟安裝路徑和儲存位置。",
+    "leaguePath": {
+      "label": "英雄聯盟路徑",
+      "checking": "正在檢查…",
+      "valid": "路徑有效",
+      "invalid": "路徑無效",
+      "placeholder": "C:\\Riot Games\\League of Legends\\Game\\League of Legends.exe",
+      "browse": "瀏覽",
+      "change": "更改",
+      "clickToEdit": "點選編輯",
+      "autoDetectTitle": "自動偵測英雄聯盟安裝位置",
+      "autoDetectSearching": "正在搜尋…",
+      "autoDetect": "自動偵測",
+      "multipleFound": "找到多個安裝目錄",
+      "recommended": "推薦",
+      "recommendedHint": "推薦最近更新過的安裝目錄。",
+      "helpText": "英雄聯盟的安裝路徑。",
+      "exampleLabel": "範例",
+      "examplePath": "C:\\Riot Games\\League of Legends\\Game\\League of Legends.exe",
+      "filterName": "英雄聯盟",
+      "errorValidation": "驗證路徑失敗",
+      "errorBrowse": "無法開啟檔案選擇器",
+      "errorAutoDetect": "未偵測到英雄聯盟安裝目錄。請手動選擇。",
+      "errorAutoDetectUnavailable": "暫不支援自動偵測"
+    },
+    "storagePath": {
+      "label": "儲存位置",
+      "custom": "自訂",
+      "default": "預設",
+      "changeTitle": "更改儲存位置",
+      "resetTitle": "還原預設位置",
+      "useDefault": "使用預設位置",
+      "helpText": "Celestial 儲存已下載和已匯入造型的位置。"
+    }
+  },
+  "appearance": {
+    "title": "外觀",
+    "description": "自訂外觀。",
+    "selectTheme": {
+      "title": "選擇主題",
+      "disabledHint": "（使用桌布時不可用）",
+      "active": "（使用中）",
+      "bgColor": "背景色",
+      "accentColor": "強調色",
+      "textColor": "文字顏色"
+    },
+    "divinePlus": {
+      "description": "開通 Divine+ 解鎖更多自訂選項"
+    },
+    "wallpaper": {
+      "title": "桌布",
+      "typeImage": "圖片",
+      "typeLiquid": "流動漸變",
+      "typeLiquidEther": "流動光霧",
+      "add": "新增桌布",
+      "change": "更改",
+      "enable": "啟用桌布",
+      "preset": "預設",
+      "presetDivine": "Divine",
+      "presetEmber": "餘燼",
+      "presetOcean": "海洋",
+      "presetAurora": "極光",
+      "presetSunset": "日落",
+      "liquidColor": "漸變色",
+      "liquidBase": "深色底色",
+      "dim": "調暗",
+      "blur": "模糊",
+      "vignette": "暗角",
+      "vignetteStrength": "暗角強度",
+      "glassmorphism": "毛玻璃效果",
+      "glassBlur": "玻璃模糊度",
+      "accentColor": "強調色",
+      "customColor": "自訂顏色"
+    },
+    "windowControls": {
+      "title": "視窗按鈕",
+      "description": "選擇關閉、最小化和最大化按鈕的樣式。"
+    },
+    "cardPlaceholder": {
+      "title": "卡片佔位圖",
+      "description": "沒有專屬封面的造型會顯示此圖片。",
+      "change": "更改",
+      "resetTitle": "還原預設",
+      "removeTitle": "移除佔位圖",
+      "useDefault": "使用預設值",
+      "customImage": "自訂圖片"
+    },
+    "bgEffect": {
+      "title": "背景特效",
+      "intensity": "強度",
+      "effectColor": "特效顏色",
+      "auto": "自動",
+      "customColor": "自訂顏色",
+      "options": {
+        "none": "無",
+        "fireflies": "螢火蟲",
+        "starfield": "星空",
+        "divine": "Divine",
+        "constellation": "星座",
+        "bubbles": "氣泡",
+        "rain": "雨滴",
+        "leaves": "落葉",
+        "sakuraLeaves": "櫻花",
+        "sparkles": "星光",
+        "sparkleSymbol": "星光"
+      }
+    },
+    "filterDialogImages": "圖片",
+    "themePresets": {
+      "title": "主題預設",
+      "description": "將完整的外觀設定儲存為檔案，或載入他人分享的主題。",
+      "export": "匯出",
+      "import": "匯入",
+      "exportNameLabel": "主題名稱",
+      "exportNamePlaceholder": "我的主題",
+      "authorLabel": "作者",
+      "authorPlaceholder": "你的姓名或暱稱",
+      "descriptionLabel": "描述",
+      "descriptionPlaceholder": "這個主題有什麼特別之處？",
+      "optional": "（選填）",
+      "byAuthor": "作者 · {{author}}",
+      "exportButton": "儲存為 .zip",
+      "exportSuccess": "主題已匯出",
+      "cancel": "取消",
+      "importSuccess": "已匯入主題「{{name}}」",
+      "importError": "匯入主題失敗",
+      "apply": "套用",
+      "applied": "已套用主題「{{name}}」",
+      "delete": "刪除",
+      "noPresets": "暫無預設。請匯出目前主題或匯入預設。",
+      "filterName": "主題檔案"
+    },
+    "glass": {
+      "title": "毛玻璃效果",
+      "variantUnsupported": "{{os}} 暫不支援"
+    },
+    "accent": {
+      "title": "強調色"
+    }
+  },
+  "hardRefresh": {
+    "title": "強制重新整理",
+    "preserved": {
+      "title": "始終保留",
+      "auth": "身份驗證資訊",
+      "leaguePath": "英雄聯盟路徑設定",
+      "appPrefs": "應用程式偏好設定與已匯入的造型"
+    },
+    "deleted": {
+      "title": "將被刪除",
+      "divineSkins": "所有從 Divine Skins 下載的內容"
+    },
+    "deleteOnly": {
+      "title": "僅刪除造型",
+      "description": "刪除 Divine 造型，保留已匯入的造型。",
+      "badge": "永久刪除，無法撤銷",
+      "confirmPrompt": "輸入 <strong>delete</strong> 確認此操作。",
+      "confirmPlaceholder": "delete",
+      "confirm": "確認",
+      "cancel": "取消"
+    },
+    "deleteAndRedownload": {
+      "title": "刪除並重新下載",
+      "description": "刪除所有 Divine 造型後重新下載。",
+      "badge": "建議在檔案損壞時使用",
+      "confirmPrompt": "輸入 <strong>delete</strong> 確認此操作。",
+      "confirmPlaceholder": "delete",
+      "confirm": "確認",
+      "cancel": "取消"
+    },
+    "messages": {
+      "deletedSuccess": "已刪除 {{count}} 款 Divine 造型",
+      "deletedNone": "沒有可刪除的 Divine 造型",
+      "redownloadNone": "沒有可重新下載的 Divine 造型",
+      "redownloadSuccess": "已重新下載 {{success}}/{{total}} 款造型",
+      "redownloadPartial": "已重新下載 {{success}}/{{total}} 款造型，{{failed}} 款失敗。請檢視記錄檔瞭解詳情。",
+      "unexpectedError": "發生意外錯誤"
+    }
+  },
+  "cacheStorage": {
+    "title": "快取儲存",
+    "description": "預先複製遊戲檔案，加快造型準備速度。",
+    "progress": {
+      "scanning": "正在掃描遊戲檔案…",
+      "copying": "正在複製遊戲檔案…",
+      "hashing": "正在建置索引…",
+      "complete": "完成！",
+      "error": "錯誤",
+      "stop": "停止",
+      "filesProgress": "{{current}} / {{total}} 個檔案"
+    },
+    "status": {
+      "title": "快取狀態",
+      "loading": "正在載入…",
+      "leagueNotConfigured": "尚未設定英雄聯盟路徑",
+      "ready": "就緒",
+      "notInitialized": "尚未初始化",
+      "wadFiles": "WAD 檔案",
+      "estimatedSize": "遊戲檔案總計",
+      "fingerprint": "檔案指紋",
+      "cachePath": "快取路徑",
+      "na": "不適用"
+    },
+    "currentCache": {
+      "title": "目前快取",
+      "diskUsage": "磁碟佔用",
+      "cachedFiles": "已快取檔案",
+      "deleteHint": "刪除快取可釋放空間，之後可重新初始化。",
+      "deleting": "正在刪除…",
+      "deleteButton": "刪除快取"
+    },
+    "actions": {
+      "initializing": "正在初始化…",
+      "initialize": "初始化",
+      "resetRebuild": "重置並重建"
+    },
+    "infoText": "將英雄和地圖的 WAD 檔案複製到替換資源快取，為載入器提供一致的基礎檔案。未更改的檔案會略過。",
+    "leaguePathWarning": "請先在「路徑設定」中設定英雄聯盟路徑。",
+    "toasts": {
+      "initSuccessTitle": "遊戲檔案已初始化",
+      "initSuccessMessage": "已複製 {{copied}} 個，已複用 {{skipped}} 個",
+      "initFailedTitle": "初始化失敗",
+      "deleteSuccessTitle": "快取已刪除",
+      "deleteSuccessMessage": "遊戲檔案快取已移除",
+      "deleteFailedTitle": "刪除快取失敗",
+      "forensicsClean": "刪除前已檢查 {{wads}} 個快取檔案，未發現損壞。診斷快照已儲存到記錄檔資料夾。",
+      "forensicsDamaged": "刪除前檢查了 {{wads}} 個快取檔案，其中 {{damaged}} 個已損壞。診斷快照已儲存到記錄檔資料夾，請將其附在支援客服單中。"
+    }
+  },
+  "backupStorage": {
+    "title": "備份儲存",
+    "description": "Celestial 在修復或精簡模組前儲存的副本，可用於撤銷這些更改。",
+    "totalSize": "總大小",
+    "backupCount": "備份",
+    "orphanedCount": "殘留備份",
+    "orphanedSize": "殘留備份大小",
+    "orphanedHint": "殘留備份來自已刪除的模組。",
+    "noBackups": "未找到備份",
+    "clearOrphaned": "清除殘留備份",
+    "clearingOrphaned": "正在清除…",
+    "clearAll": "清除所有備份",
+    "clearingAll": "正在清除…",
+    "confirmClearAll": "刪除所有備份？刪除後無法再恢復模組。",
+    "toasts": {
+      "orphanedCleared": "已清除 {{count}} 份殘留備份",
+      "orphanedClearedMessage": "已清除殘留備份，釋放了磁碟空間。",
+      "allCleared": "已清除 {{count}} 份備份",
+      "allClearedMessage": "所有修復備份均已移除",
+      "clearFailed": "清除備份失敗"
+    }
+  },
+  "hashDatabase": {
+    "title": "雜湊資料庫",
+    "description": "只需下載一次（約 200 MB），幫助 Celestial 識別遊戲檔案。NoSkin 和部分修復功能需要此資料庫。",
+    "status": "狀態",
+    "downloaded": "已下載（{{size}}）",
+    "notDownloaded": "未下載",
+    "downloading": "正在下載…",
+    "redownload": "重新下載",
+    "download": "下載",
+    "deleting": "正在刪除…",
+    "deleteButton": "刪除",
+    "starting": "正在啟動…",
+    "downloadFailed": "下載失敗",
+    "toasts": {
+      "downloadSuccess": "雜湊資料庫已下載",
+      "downloadFailed": "下載失敗",
+      "deleteSuccess": "雜湊資料庫已刪除",
+      "deleteFailed": "刪除失敗"
+    }
+  },
+  "creatorHub": {
+    "title": "創作中心",
+    "description": "模組開發設定。",
+    "importDefaults": {
+      "title": "匯入預設值",
+      "description": "新匯入模組的預設後設資料。",
+      "creatorName": "作者名稱",
+      "descriptionField": "描述",
+      "homeUrl": "首頁網址",
+      "homeUrlPlaceholder": "https://...",
+      "heartUrl": "支持作者的連結（Heart URL）",
+      "heartUrlPlaceholder": "https://...",
+      "helper": "每次匯入或建立模組時自動填入。"
+    },
+    "autoImageImport": {
+      "label": "自動匯入圖片",
+      "description": "使用專案資料夾中的圖片作為模組封面。"
+    },
+    "includeInPatcher": {
+      "label": "加入主載入器",
+      "description": "將創作中心的專案與普通造型一起套用。"
+    },
+    "reloadBeforePatcher": {
+      "label": "啟動載入器前重新載入模組",
+      "description": "套用修補程式前重新載入創作中心的所有模組。"
+    },
+    "stripUnmodified": {
+      "label": "剔除未修改的資源",
+      "description": "排除與遊戲原檔案相同的檔案，減小模組體積。"
+    },
+    "stripUnknown": {
+      "label": "剔除未知條目",
+      "description": "排除遊戲無法識別的檔案。這也可能移除你自己的自訂檔案。",
+      "warningTitle": "警告",
+      "warningMessage": "移除遊戲中不存在的 WAD 條目。建置結果將不再包含更改過路徑的檔案、新粒子和自訂貼圖。僅當模組不含自訂資源時才應啟用。",
+      "confirm": "仍要啟用",
+      "cancel": "取消"
+    },
+    "crashWarning": {
+      "label": "遊戲當機警告",
+      "description": "英雄聯盟當機時顯示彈出提示併發送通知。"
+    },
+    "hotkeys": {
+      "title": "全域快速鍵",
+      "description": "在對戰中也可使用這些快速鍵。",
+      "reloadMods": {
+        "label": "重新載入模組",
+        "description": "關閉英雄聯盟並重新載入模組，以便測試更改。"
+      },
+      "killLeague": {
+        "label": "強制關閉遊戲",
+        "description": "強制關閉英雄聯盟。"
+      },
+      "capturing": "按下單個按鍵或組合鍵…",
+      "noHotkeySet": "未設定快速鍵",
+      "cancel": "取消",
+      "change": "更改",
+      "setHotkey": "設定快速鍵",
+      "disable": "停用",
+      "toastSet": "快速鍵已設為 {{hotkey}}",
+      "toastCleared": "快速鍵已清除",
+      "toastFailed": "無法註冊快速鍵。錯誤訊息為 {{error}}"
+    },
+    "stopPatcherOnKill": {
+      "label": "強制關閉遊戲時停止載入器",
+      "description": "使用強制關閉遊戲的快速鍵時，同時停止載入器。"
+    }
+  },
+  "sections": {
+    "patcher": "載入器",
+    "hotkeys": "快速鍵",
+    "font": "字型",
+    "sound": "聲音",
+    "corners": "圓角",
+    "creatorPreferences": "偏好設定"
+  },
+  "shell": {
+    "resetToDefault": "還原預設",
+    "clearSearch": "清除搜尋",
+    "noResults": "沒有與「{{query}}」相符的設定",
+    "groups": {
+      "app": "應用程式",
+      "game": "遊戲與快取",
+      "creator": "創作者"
+    },
+    "version": "Celestial v{{version}}",
+    "whatsNew": "更新內容",
+    "readMore": "展開詳情",
+    "showLess": "收合",
+    "notRecommended": "不推薦。",
+    "noResultsHint": "請嘗試更短的關鍵詞，或直接跳到以下設定。"
+  },
+  "overlay": {
+    "gameIntegration": {
+      "title": "遊戲整合",
+      "checking": "正在檢查平台支援情況…",
+      "unavailable": "此平台暫不支援遊戲內載入、浮動視窗和遊戲快速鍵。你仍可管理造型庫和創作專案。"
+    },
+    "autoStart": {
+      "label": "自動啟動",
+      "description": "進入英雄選擇階段時自動啟動載入器。"
+    },
+    "champSelectOverlay": {
+      "label": "選角浮動視窗",
+      "description": "在英雄選擇階段將造型選擇器顯示在遊戲使用者端上方。"
+    },
+    "holdPatcher": {
+      "label": "等待資源就緒",
+      "description": "替換資源尚未準備好時，暫緩遊戲啟動。"
+    },
+    "killLeague": {
+      "label": "強制關閉遊戲",
+      "description": "即使在對戰中也能關閉英雄聯盟的快速鍵。"
+    },
+    "killLeagueStopsPatcher": {
+      "label": "強制關閉遊戲時同時停止載入器",
+      "description": "使用此快速鍵時同時停用造型。"
+    },
+    "killReconnect": {
+      "label": "關閉並重新連線",
+      "description": "重新啟動英雄聯盟並重新進入目前對戰的快速鍵。"
+    },
+    "killReconnectStopsPatcher": {
+      "label": "關閉並重新連線時同時停止載入器",
+      "description": "同時從頭載入造型，需要更多時間。"
+    }
+  },
+  "macVersion": {
+    "title": "Mac 版有哪些不同",
+    "intro": "Mac 版 Celestial 支援瀏覽、下載、匯入、整理和套用造型。以下功能目前僅在 Windows 上提供。",
+    "feedback": "希望 Mac 版加入其中某項功能？請告訴我們，以便優先安排。",
+    "different": "Mac 版有所不同",
+    "groups": {
+      "game": "遊戲內工具",
+      "generators": "自動產生的模組",
+      "creator": "創作工具",
+      "repair": "修復與最佳化",
+      "imports": "匯入",
+      "appearance": "外觀",
+      "system": "系統"
+    },
+    "items": {
+      "champSelect": {
+        "label": "選角浮動視窗",
+        "description": "顯示在遊戲上方的造型選擇器和狀態提示。"
+      },
+      "autoStart": {
+        "label": "自動啟動與等待資源就緒",
+        "description": "在 Mac 上，請到「已安裝造型」頁面，按下按鈕手動套用造型。"
+      },
+      "randomizer": {
+        "label": "隨機造型",
+        "description": "每局隨機為你選擇一款造型。"
+      },
+      "hotkeys": {
+        "label": "快速鍵",
+        "description": "強制關閉遊戲、關閉並重新連線，以及重新載入模組。"
+      },
+      "crashWarning": {
+        "label": "遊戲當機警告",
+        "description": "當造型可能導致遊戲當機時提醒你。"
+      },
+      "patchingOptions": {
+        "label": "載入選項",
+        "description": "快速載入和 WAD 排除清單。Mac 版僅支援一種載入方式。"
+      },
+      "noskin": {
+        "label": "NoSkin",
+        "description": "移除隊友的造型，讓你的自訂造型始終顯示。"
+      },
+      "honorRecall": {
+        "label": "榮譽回城",
+        "description": "移除榮譽回城動畫。"
+      },
+      "skinlite": {
+        "label": "SkinLite",
+        "description": "讓同一模組適用於該英雄的所有造型。"
+      },
+      "creatorHub": {
+        "label": "創作中心",
+        "description": "專案、圖層、路徑重新導向、資源工具以及從 Flint 即時重新載入。"
+      },
+      "upload": {
+        "label": "上傳到 Divine",
+        "description": "直接從 Celestial 釋出自己的造型。"
+      },
+      "repairTools": {
+        "label": "修復工具",
+        "description": "對因遊戲更新而失效的造型執行快速、深度或批次修復。"
+      },
+      "importFixes": {
+        "label": "匯入時修復",
+        "description": "新增造型時自動修復貼圖、配音、裝備、特效和血條。"
+      },
+      "optimize": {
+        "label": "最佳化匯入的模組",
+        "description": "移除造型不需要的檔案。"
+      },
+      "gameChecks": {
+        "label": "遊戲相容性檢查",
+        "description": "Mac 版可檢查造型的建置是否正確，暫時無法判斷它是否相容目前遊戲版本。"
+      },
+      "rawImports": {
+        "label": "匯入原始 WAD 和資料夾",
+        "description": "Mac 版可匯入 .fantome、.modpkg 和 .zip 造型包，不支援未封裝的資料夾和 .wad.client 檔案。"
+      },
+      "cslol": {
+        "label": "從 CSLOL 匯入",
+        "description": "從 cslol-manager 遷移造型庫。"
+      },
+      "customFonts": {
+        "label": "自訂字型",
+        "description": "Mac 版使用內建字型。"
+      },
+      "themePresets": {
+        "label": "主題預設",
+        "description": "將完整的外觀設定儲存為檔案，以便分享或載入。"
+      },
+      "animated": {
+        "label": "動態桌布與背景特效",
+        "description": "Mac 版支援靜態圖片桌布。"
+      },
+      "glass": {
+        "label": "玻璃與模糊效果",
+        "description": "桌布模糊、毛玻璃效果以及 Windows 的亞克力和雲母背景。"
+      },
+      "windowControls": {
+        "label": "視窗按鈕樣式",
+        "description": "Mac 版沿用系統的關閉、最小化和縮放按鈕。"
+      },
+      "discord": {
+        "label": "Discord 動態狀態",
+        "description": "在 Discord 個人資料中顯示 Celestial。"
+      },
+      "autostart": {
+        "label": "開機啟動",
+        "description": "登入系統時 Celestial 不會自動開啟。"
+      },
+      "tray": {
+        "label": "最小化到系統匣",
+        "description": "Celestial 會保留在Dock中。點選圖示即可重新顯示視窗。"
+      },
+      "overlayCache": {
+        "label": "替換資源快取",
+        "description": "Windows 版通過這項快取加快造型準備速度。Mac 版不使用此快取。"
+      }
+    }
+  }
+}

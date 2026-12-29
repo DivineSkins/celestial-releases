@@ -1,0 +1,148 @@
+{
+  "modal": {
+    "title": "帮助中心",
+    "subtitle": "请选择一个问题",
+    "close": "关闭帮助中心",
+    "anythingElse": "还有其他需要帮助的地方吗？",
+    "browseIntro": "按类别浏览主题，点击问题即可查看答案。",
+    "back": "返回",
+    "home": "首页"
+  },
+  "faq": {
+    "categories": {
+      "crashes": "游戏崩溃",
+      "mods-not-working": "模组不生效",
+      "patcher-problems": "加载器问题",
+      "setup": "设置与安装",
+      "league-client": "游戏客户端与选人",
+      "account": "账号与订阅",
+      "general": "常规"
+    },
+    "questions": {
+      "why-does-my-game-crash": {
+        "label": "游戏为什么会崩溃？",
+        "answer": "游戏崩溃通常与某一个异常模组有关。模组本身可能有问题，也可能在游戏更新后突然失效。\n\n最快的办法是使用[崩溃排查向导](action:open-debug-crash)，逐步测试并找出有问题的模组。\n\n也可以手动排查。先禁用一半模组并启动游戏，再将仍会引发崩溃的那一组分成两半，直到只剩一个。详见**什么是二分排查法？**\n\n找到异常模组后，先试试[修复](action:open-library)，不必急着删除。右键点击该模组的卡片，选择**修复**。只修复这个模组即可。\n\n如果仍然崩溃，或无法定位到具体模组，请[清除缓存](action:open-clear-cache)后重试。这会重新构建所有修改过的文件，清除损坏的数据。"
+      },
+      "crash-half-half": {
+        "label": "什么是二分排查法？",
+        "answer": "二分排查法能从大量模组中快速找出一个有问题的模组。\n\n- 禁用当前已启用模组的一半，启动英雄联盟。\n- 如果游戏仍然崩溃，问题就在还启用的那一半。否则，问题就在刚刚禁用的那一半。\n- 继续将有问题的那一组对半分，直到只剩一个模组。\n\n也可以使用[崩溃排查向导](action:open-debug-crash)自动排查。"
+      },
+      "crash-wizard-how": {
+        "label": "向导如何排查？",
+        "answer": "向导会用二分法排查。它会禁用一半模组，请你启动游戏，再根据是否崩溃缩小排查范围。\n\n结束后会恢复原来的设置，你可以随时取消。点击[崩溃排查向导](action:open-debug-crash)开始。"
+      },
+      "crash-works-on-other-launchers": {
+        "label": "模组在其他启动器中正常，在这里却导致崩溃",
+        "answer": "请在设置中[清除缓存](action:open-clear-cache)后重试。\n\n如果仍然无效或问题再次出现，请到我们的 [Discord](action:open-discord-support) 提交工单，附上**日志**、模组的 **`.fantome`** 文件和其他相关信息，帮助我们查明原因。"
+      },
+      "crash-after-patch": {
+        "label": "游戏更新后开始崩溃",
+        "answer": "Riot 大约每两周更新一次英雄联盟，适配上一版本的模组可能因此失效。作者通常会在一天内发布修复。\n\n在等待期间，可以运行[崩溃排查向导](action:open-debug-crash)找出不兼容的模组，或[清除缓存](action:open-clear-cache)后重试。"
+      },
+      "crash-specific-champ": {
+        "label": "只有使用特定英雄时才会崩溃",
+        "answer": "通常是该英雄的一个模组出现了问题。请打开[皮肤库](action:open-library)，按英雄名称筛选并禁用该英雄的全部模组。\n\n如果游戏恢复正常，请逐一重新启用模组。再次崩溃前最后启用的那个模组很可能就是原因。\n\n删除之前，可以右键点击该模组的卡片，选择**修复**。只修复这一个模组即可。虽然未必能解决问题，但值得一试。"
+      },
+      "crash-still-stuck": {
+        "label": "尝试以上方法后仍然崩溃",
+        "answer": "请在设置中[清除缓存](action:open-clear-cache)后重试。\n\n如果仍然无效或问题再次出现，请到我们的 [Discord](action:open-discord-support) 提交工单，附上**日志**、模组的 **`.fantome`** 文件和其他相关信息。如果方便，请先用另一个启动器测试同一模组，以便判断问题出在模组还是启动器。"
+      },
+      "mod-doesnt-appear-in-game": {
+        "label": "已启用模组，游戏里却看不到",
+        "answer": "请逐项检查。\n\n- 确认游戏没有运行，然后打开[诊断](action:open-diagnostic)页面并运行检查。\n- 检查皮肤槽位。多数模组只覆盖经典造型。如果选人时选择了其他皮肤，请为此模组启用 **SkinLite**。\n- 检查当前配置方案是否已启用该模组。在[皮肤库](action:open-library)中打开相应开关，然后重新应用。"
+      },
+      "mods-overlapping": {
+        "label": "同一英雄的两个模组发生冲突",
+        "answer": "[皮肤库](action:open-library)中位置靠上的模组优先。拖动模组即可调整顺序。\n\n通常只有修改了相同文件的模组才会冲突，例如两者都替换模型。如果一个只改特效，另一个只改模型，通常可以同时生效。"
+      },
+      "skin-mid-game": {
+        "label": "对局中切换皮肤没有生效",
+        "answer": "选人阶段锁定英雄时就会加载皮肤。游戏开始后再开关模组不会改变当前对局的外观。\n\n如果开局前已启用皮肤却仍未生效，可能是加载器错过了加载时机。请停止加载器，[清除缓存](action:open-clear-cache)后重新启动加载器，再重新连接对局。"
+      },
+      "works-in-cslol-but-not-us": {
+        "label": "模组在 CSLoL 中生效，在 Celestial 中却不生效",
+        "answer": "如果某个模组在 CSLoL 或其他启动器中正常，在这里却无法使用，请到我们的 [Discord](action:open-discord-support) 提交工单，附上日志和相关游戏文件，方便我们调查。"
+      },
+      "mod-import-failed": {
+        "label": "导入模组失败",
+        "answer": "如果导入失败，请到我们的 [Discord](action:open-discord-support) 提交工单并附上模组文件，以便排查。"
+      },
+      "patcher-start-fails": {
+        "label": "加载器启动失败或没有反应",
+        "answer": "请停止加载器，[清除缓存](action:open-clear-cache)后重新启动加载器。这通常能解决启动时没有反应的问题。\n\n如果仍无法启动，请检查 Celestial 的运行权限，并在[设置](action:open-settings)中确认英雄联盟路径正确。"
+      },
+      "patcher-button-greyed": {
+        "label": "启动加载器按钮呈灰色",
+        "answer": "还没有启用任何皮肤。请打开[皮肤库](action:open-library)，启用至少一个模组。只要有可加载的内容，就可以点击启动按钮。"
+      },
+      "patcher-modify-error": {
+        "label": "「修改模组前请先停止加载器」",
+        "answer": "打开加载器面板并点击**停止**，修改皮肤库后再次点击**启动**。切换配置方案时也一样。"
+      },
+      "league-path-not-detected": {
+        "label": "Celestial 找不到英雄联盟安装目录",
+        "answer": "打开[设置](action:open-settings)，进入**路径设置**，手动选择包含 `LeagueClient.exe` 和 `Game` 子文件夹的英雄联盟目录。\n\n如果无法选中，可能是目录不对。请尝试上一层或下一层目录。"
+      },
+      "mod-storage-path": {
+        "label": "模组应该存放在哪里？",
+        "answer": "大多数情况下使用默认位置即可。若想移到其他位置，例如空间更大的磁盘，请在[设置](action:open-settings)的**路径设置**中选择空文件夹。\n\n请避开 OneDrive、Dropbox 等同步文件夹，后台同步可能损坏缓存。"
+      },
+      "defender-flagged": {
+        "label": "Windows Defender 标记了安装程序",
+        "answer": "安全软件有时会对游戏模组加载器发出警告。请先核对下载来源、数字签名和具体检测结果，勿直接认定为误报。\n\n如果 SmartScreen 显示警告，请保留防护设置并联系开发者。也可以向 Microsoft 提交**疑似误报**供其核查。"
+      },
+      "overlay-not-showing": {
+        "label": "选人时没有显示浮窗",
+        "answer": "只有[皮肤库](action:open-library)里至少有一款适用于已锁定英雄的皮肤时，才会显示浮窗。"
+      },
+      "skin-preview-missing": {
+        "label": "皮肤预览无法加载",
+        "answer": "首次查看皮肤时会从内容分发网络（CDN）获取预览图。如果没有显示，请检查网络连接，并尝试[清除缓存](action:open-clear-cache)以重新下载。"
+      },
+      "auto-skin-per-champ": {
+        "label": "能为每个英雄自动应用指定皮肤吗？",
+        "answer": "可以。在[皮肤库](action:open-library)里启用该英雄要使用的模组，并确保它在该英雄的所有模组中优先级最高。每次锁定该英雄时，加载器都会应用它。"
+      },
+      "lcu-disconnected": {
+        "label": "「游戏客户端已断开连接」",
+        "answer": "从系统托盘完全退出游戏客户端，等待几秒后重新打开。如果仍提示断开连接，请在[设置](action:open-settings)中检查游戏路径。"
+      },
+      "cant-log-in": {
+        "label": "无法登录",
+        "answer": "大多数情况下，问题与网络连接或 DNS 有关，账号本身未必有异常。\n\n可以安装免费的 [Cloudflare WARP](action:open-cloudflare-warp)，或连接 VPN 后再次尝试登录。"
+      },
+      "reset-password": {
+        "label": "重置密码",
+        "answer": "请在网站上重置密码。前往 **divineskins.gg**，点击**登录 → 忘记密码**，按邮件中的链接操作，再用新密码登录启动器。"
+      },
+      "divine-plus": {
+        "label": "Divine+ 有哪些权益？",
+        "answer": "**Divine+** 是付费会员服务，提供商店高级皮肤、更快的下载速度、新功能抢先体验和启动器内的会员徽章。\n\n所有核心模组功能仍然免费。你可以按需订阅 Divine+，并在 **divineskins.gg** 管理订阅。"
+      },
+      "subscription-not-applied": {
+        "label": "已经订阅，启动器仍显示免费版",
+        "answer": "从标题栏菜单退出登录，再重新登录以刷新订阅状态。\n\n如果仍显示免费版，请在 **divineskins.gg** 确认订阅有效，且启动器登录邮箱与订阅邮箱一致。若两者都正确，请到 [Discord](action:open-discord-support) 提交工单。"
+      },
+      "change-language": {
+        "label": "如何切换语言？",
+        "answer": "打开[设置](action:open-settings)，在**常规**中选择显示语言。可选语言包括简体中文、繁体中文、英语、德语、西班牙语、法语、波兰语、葡萄牙语（巴西）、俄语、土耳其语和越南语。\n\n切换后立即生效，无需重启。"
+      },
+      "theme": {
+        "label": "更换主题或使用浅色模式",
+        "answer": "打开[设置](action:open-settings) → **外观**，可选择深色、浅色、玻璃和极简主题。还可以为各主题单独设置强调色和背景图片。"
+      },
+      "start-with-windows": {
+        "label": "随 Windows 启动 Celestial",
+        "answer": "打开[设置](action:open-settings)，在常规设置中启用**开机启动**。同时开启**最小化到系统托盘**，随时点击图标即可打开加载器。"
+      },
+      "minimize-to-tray": {
+        "label": "最小化到系统托盘",
+        "answer": "在[设置](action:open-settings)中启用**最小化到系统托盘**。关闭窗口后 Celestial 会继续在托盘中运行，双击图标即可重新打开。"
+      },
+      "where-are-logs": {
+        "label": "日志在哪里？",
+        "answer": "打开[设置](action:open-settings) → 常规 → 故障排查 → **打开日志文件夹**。在 [Discord](action:open-discord-support) 反馈问题时，请附上最新的 `.log` 文件。"
+      }
+    }
+  }
+}
