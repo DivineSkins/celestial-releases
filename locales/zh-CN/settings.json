@@ -1,0 +1,729 @@
+{
+  "title": "设置",
+  "loading": "正在加载设置…",
+  "searchPlaceholder": "搜索设置",
+  "tabs": {
+    "general": "常规",
+    "performance": "优化",
+    "import": "导入",
+    "patching": "补丁加载",
+    "paths": "路径设置",
+    "appearance": "外观",
+    "cacheStorage": "缓存存储",
+    "hardRefresh": "强制刷新",
+    "creatorHub": "创作中心",
+    "leagueOverlay": "游戏内浮窗",
+    "storageSupport": "存储与支持",
+    "macVersion": "Mac 与 Windows 的区别"
+  },
+  "general": {
+    "title": "常规设置",
+    "description": "设置应用的基本选项和运行方式。",
+    "language": {
+      "label": "语言",
+      "description": "选择 Celestial 的显示语言。"
+    },
+    "collapseSidebar": {
+      "label": "收起侧边栏",
+      "description": "将侧边栏按钮移到顶栏。"
+    },
+    "discordRpc": {
+      "label": "启用 Discord 丰富状态",
+      "description": "让 Discord 好友看到你正在使用 Celestial。"
+    },
+    "champSelectOverlay": {
+      "label": "选人浮窗",
+      "description": "选人阶段显示皮肤选择浮窗。"
+    },
+    "minimizeToTray": {
+      "label": "最小化到系统托盘",
+      "description": "将 Celestial 隐藏到时钟旁的系统托盘，不在任务栏显示。"
+    },
+    "launchOnStartup": {
+      "label": "开机启动",
+      "description": "开机时自动打开 Celestial。"
+    },
+    "startInTray": {
+      "label": "启动时隐藏到托盘",
+      "description": "开机启动 Celestial 时隐藏到时钟旁，不弹出主窗口。",
+      "requiresAutostart": "请先开启「开机启动」。"
+    },
+    "copyLogs": {
+      "title": "将日志复制到剪贴板",
+      "description": "复制应用日志以排查问题。",
+      "success": "日志已复制到剪贴板！",
+      "error": "复制日志失败",
+      "copying": "正在复制…",
+      "button": "复制日志"
+    },
+    "setupWizard": {
+      "title": "设置向导",
+      "description": "重新进行首次设置。",
+      "button": "重新运行",
+      "rerun": "重新运行设置向导"
+    },
+    "wadBlocklist": {
+      "label": "WAD 排除列表",
+      "description": "列出禁止 Celestial 更改的游戏文件。仅在支持人员要求时添加。",
+      "placeholder": "例如 Aatrox.wad.client",
+      "add": "添加",
+      "empty": "未排除任何 WAD 文件"
+    },
+    "sections": {
+      "app": "应用",
+      "startup": "启动与托盘",
+      "performance": "性能",
+      "notifications": "通知",
+      "localization": {
+        "title": "本地化",
+        "description": "语言和地区格式。"
+      },
+      "window": {
+        "title": "窗口行为",
+        "description": "关闭或最小化启动器时的行为。"
+      },
+      "integrations": {
+        "title": "集成",
+        "description": "外部服务和浮窗。"
+      },
+      "troubleshooting": {
+        "title": "故障排查",
+        "description": "诊断与恢复工具。"
+      },
+      "patching": {
+        "title": "补丁加载",
+        "description": "替换资源与 WAD 选项。"
+      }
+    },
+    "experimental": "实验性功能",
+    "openLogs": {
+      "title": "打开日志文件夹",
+      "description": "打开存放 Celestial 日志的文件夹。支持人员可能需要这些日志。",
+      "error": "无法打开日志文件夹。",
+      "button": "打开",
+      "opening": "正在打开…"
+    },
+    "disableCrashWarn": {
+      "title": "关闭崩溃警告？",
+      "body": "英雄联盟崩溃通常意味着某个模组有问题。关闭后将不再收到崩溃提醒，更难判断需要修复哪个模组。"
+    },
+    "disableUpdateWarn": {
+      "title": "关闭更新提醒？",
+      "body": "关闭后，英雄联盟更新时将不再提醒。每次更新后都要从头重建替换资源，首次加载会比较慢。"
+    },
+    "fastLoading": {
+      "description": "几乎瞬间就能准备好皮肤，磁盘占用极少。此功能仍在测试中。"
+    },
+    "toastNotifications": {
+      "description": "用小浮窗显示加载器当前的操作。"
+    },
+    "crashWarning": {
+      "description": "英雄联盟崩溃时提醒我。崩溃通常由异常皮肤引起。"
+    },
+    "gameUpdateNotice": {
+      "description": "游戏更新导致下次加载变慢时提醒我。"
+    }
+  },
+  "performance": {
+    "title": "优化",
+    "description": "优化渲染，减少资源占用。",
+    "disableChampionIcons": {
+      "label": "禁用英雄图标",
+      "description": "隐藏卡片上的英雄图标。"
+    },
+    "skipConflictCheck": {
+      "label": "跳过冲突检查",
+      "description": "当两个模组更改同一文件时，不再询问如何处理。"
+    },
+    "disableWarn": {
+      "agree": "仍要关闭"
+    },
+    "disableOptimizeWarn": {
+      "title": "关闭导入优化？",
+      "body": "导入优化能减小资源体积，加快加载。关闭后替换资源会变大。"
+    },
+    "disableCheckWarn": {
+      "title": "关闭导入检查？",
+      "body": "导入有问题的模组时会发出警告。关闭后这些模组将不会被标记。"
+    },
+    "disableRepairWarn": {
+      "title": "关闭导入修复？",
+      "body": "导入时自动修复有问题的皮肤。关闭后需要逐一手动修复。"
+    },
+    "hpBarWarn": {
+      "title": "更改血条参数？",
+      "agree": "仍要更改",
+      "body": "Riot 默认使用 12。其他值会导致所有英雄皮肤的血条异常。请仅在明确了解后果时更改。"
+    },
+    "lowEndMode": {
+      "description": "减少特效，隐藏皮肤图片并停用 GIF 动画。"
+    },
+    "reduceEffects": {
+      "description": "减少动画和视觉特效，隐藏皮肤图片并停止播放 GIF。"
+    },
+    "autoPruneCascadeOnImport": {
+      "description": "移除模组中与游戏原文件相同的文件，加快皮肤加载。"
+    },
+    "checkModsForIssues": {
+      "description": "标记可能导致游戏崩溃的新模组。"
+    },
+    "repairModsOnImport": {
+      "description": "添加模组时自动修复问题。"
+    },
+    "autoFixHpBar": {
+      "description": "修复英雄头顶的异常血条。"
+    },
+    "autoFixVoiceover": {
+      "description": "恢复皮肤缺失的语音台词。"
+    },
+    "autoFixGear": {
+      "description": "修复可能导致游戏崩溃的可切换装备。"
+    },
+    "autoFixVfx": {
+      "description": "恢复缺失的技能特效。"
+    },
+    "autoFixTextures": {
+      "description": "让旧版皮肤的贴图和模型继续正常显示。"
+    },
+    "autoFixRelocateBins": {
+      "description": "将旧版皮肤文件移到游戏当前读取的位置。"
+    },
+    "autoFixNukeChampBin": {
+      "description": "使用当前游戏版本的英雄数据。"
+    }
+  },
+  "import": {
+    "sections": {
+      "checks": "检查",
+      "autoFixes": "自动修复"
+    },
+    "repairNeedsCheck": "请先开启「检查模组问题」。"
+  },
+  "patching": {
+    "sections": {
+      "method": "加载方式",
+      "conflicts": "冲突"
+    }
+  },
+  "paths": {
+    "title": "路径设置",
+    "description": "设置英雄联盟安装路径和存储位置。",
+    "leaguePath": {
+      "label": "英雄联盟路径",
+      "checking": "正在检查…",
+      "valid": "路径有效",
+      "invalid": "路径无效",
+      "placeholder": "C:\\Riot Games\\League of Legends\\Game\\League of Legends.exe",
+      "browse": "浏览",
+      "change": "更改",
+      "clickToEdit": "点击编辑",
+      "autoDetectTitle": "自动检测英雄联盟安装位置",
+      "autoDetectSearching": "正在搜索…",
+      "autoDetect": "自动检测",
+      "multipleFound": "找到多个安装目录",
+      "recommended": "推荐",
+      "recommendedHint": "推荐最近更新过的安装目录。",
+      "helpText": "英雄联盟的安装路径。",
+      "exampleLabel": "示例",
+      "examplePath": "C:\\Riot Games\\League of Legends\\Game\\League of Legends.exe",
+      "filterName": "英雄联盟",
+      "errorValidation": "验证路径失败",
+      "errorBrowse": "无法打开文件浏览器",
+      "errorAutoDetect": "未检测到英雄联盟安装目录。请手动选择。",
+      "errorAutoDetectUnavailable": "暂不支持自动检测"
+    },
+    "storagePath": {
+      "label": "存储位置",
+      "custom": "自定义",
+      "default": "默认",
+      "changeTitle": "更改存储位置",
+      "resetTitle": "恢复默认位置",
+      "useDefault": "使用默认位置",
+      "helpText": "Celestial 保存已下载和已导入皮肤的位置。"
+    }
+  },
+  "appearance": {
+    "title": "外观",
+    "description": "自定义外观。",
+    "selectTheme": {
+      "title": "选择主题",
+      "disabledHint": "（使用壁纸时不可用）",
+      "active": "（使用中）",
+      "bgColor": "背景色",
+      "accentColor": "强调色",
+      "textColor": "文字颜色"
+    },
+    "divinePlus": {
+      "description": "开通 Divine+ 解锁更多自定义选项"
+    },
+    "wallpaper": {
+      "title": "壁纸",
+      "typeImage": "图片",
+      "typeLiquid": "流动渐变",
+      "typeLiquidEther": "流动光雾",
+      "add": "添加壁纸",
+      "change": "更改",
+      "enable": "启用壁纸",
+      "preset": "预设",
+      "presetDivine": "Divine",
+      "presetEmber": "余烬",
+      "presetOcean": "海洋",
+      "presetAurora": "极光",
+      "presetSunset": "日落",
+      "liquidColor": "渐变色",
+      "liquidBase": "深色底色",
+      "dim": "调暗",
+      "blur": "模糊",
+      "vignette": "暗角",
+      "vignetteStrength": "暗角强度",
+      "glassmorphism": "毛玻璃效果",
+      "glassBlur": "玻璃模糊度",
+      "accentColor": "强调色",
+      "customColor": "自定义颜色"
+    },
+    "windowControls": {
+      "title": "窗口按钮",
+      "description": "选择关闭、最小化和最大化按钮的样式。"
+    },
+    "cardPlaceholder": {
+      "title": "卡片占位图",
+      "description": "没有专属封面的皮肤会显示此图片。",
+      "change": "更改",
+      "resetTitle": "恢复默认",
+      "removeTitle": "移除占位图",
+      "useDefault": "使用默认设置",
+      "customImage": "自定义图片"
+    },
+    "bgEffect": {
+      "title": "背景特效",
+      "intensity": "强度",
+      "effectColor": "特效颜色",
+      "auto": "自动",
+      "customColor": "自定义颜色",
+      "options": {
+        "none": "无",
+        "fireflies": "萤火虫",
+        "starfield": "星空",
+        "divine": "Divine",
+        "constellation": "星座",
+        "bubbles": "气泡",
+        "rain": "雨滴",
+        "leaves": "落叶",
+        "sakuraLeaves": "樱花",
+        "sparkles": "星光",
+        "sparkleSymbol": "星光"
+      }
+    },
+    "filterDialogImages": "图片",
+    "themePresets": {
+      "title": "主题预设",
+      "description": "将完整的外观设置保存为文件，或加载他人分享的主题。",
+      "export": "导出",
+      "import": "导入",
+      "exportNameLabel": "主题名称",
+      "exportNamePlaceholder": "我的主题",
+      "authorLabel": "作者",
+      "authorPlaceholder": "你的姓名或昵称",
+      "descriptionLabel": "描述",
+      "descriptionPlaceholder": "这个主题有什么特别之处？",
+      "optional": "（可选）",
+      "byAuthor": "作者 · {{author}}",
+      "exportButton": "保存为 .zip",
+      "exportSuccess": "主题已导出",
+      "cancel": "取消",
+      "importSuccess": "已导入主题「{{name}}」",
+      "importError": "导入主题失败",
+      "apply": "应用",
+      "applied": "已应用主题「{{name}}」",
+      "delete": "删除",
+      "noPresets": "暂无预设。请导出当前主题或导入预设。",
+      "filterName": "主题文件"
+    },
+    "glass": {
+      "title": "毛玻璃效果",
+      "variantUnsupported": "{{os}} 暂不支持"
+    },
+    "accent": {
+      "title": "强调色"
+    }
+  },
+  "hardRefresh": {
+    "title": "强制刷新",
+    "preserved": {
+      "title": "始终保留",
+      "auth": "身份验证信息",
+      "leaguePath": "英雄联盟路径设置",
+      "appPrefs": "应用偏好与已导入的皮肤"
+    },
+    "deleted": {
+      "title": "将被删除",
+      "divineSkins": "所有从 Divine Skins 下载的内容"
+    },
+    "deleteOnly": {
+      "title": "仅删除皮肤",
+      "description": "删除 Divine 皮肤，保留已导入的皮肤。",
+      "badge": "永久删除，无法撤销",
+      "confirmPrompt": "输入 <strong>delete</strong> 确认此操作。",
+      "confirmPlaceholder": "delete",
+      "confirm": "确认",
+      "cancel": "取消"
+    },
+    "deleteAndRedownload": {
+      "title": "删除并重新下载",
+      "description": "删除所有 Divine 皮肤后重新下载。",
+      "badge": "建议在文件损坏时使用",
+      "confirmPrompt": "输入 <strong>delete</strong> 确认此操作。",
+      "confirmPlaceholder": "delete",
+      "confirm": "确认",
+      "cancel": "取消"
+    },
+    "messages": {
+      "deletedSuccess": "已删除 {{count}} 款 Divine 皮肤",
+      "deletedNone": "没有可删除的 Divine 皮肤",
+      "redownloadNone": "没有可重新下载的 Divine 皮肤",
+      "redownloadSuccess": "已重新下载 {{success}}/{{total}} 款皮肤",
+      "redownloadPartial": "已重新下载 {{success}}/{{total}} 款皮肤，{{failed}} 款失败。请查看日志了解详情。",
+      "unexpectedError": "发生意外错误"
+    }
+  },
+  "cacheStorage": {
+    "title": "缓存存储",
+    "description": "预先复制游戏文件，加快皮肤准备速度。",
+    "progress": {
+      "scanning": "正在扫描游戏文件…",
+      "copying": "正在复制游戏文件…",
+      "hashing": "正在构建索引…",
+      "complete": "完成！",
+      "error": "错误",
+      "stop": "停止",
+      "filesProgress": "{{current}} / {{total}} 个文件"
+    },
+    "status": {
+      "title": "缓存状态",
+      "loading": "正在加载…",
+      "leagueNotConfigured": "尚未设置英雄联盟路径",
+      "ready": "就绪",
+      "notInitialized": "尚未初始化",
+      "wadFiles": "WAD 文件",
+      "estimatedSize": "游戏文件总计",
+      "fingerprint": "文件指纹",
+      "cachePath": "缓存路径",
+      "na": "不适用"
+    },
+    "currentCache": {
+      "title": "当前缓存",
+      "diskUsage": "磁盘占用",
+      "cachedFiles": "已缓存文件",
+      "deleteHint": "删除缓存可释放空间，之后可重新初始化。",
+      "deleting": "正在删除…",
+      "deleteButton": "删除缓存"
+    },
+    "actions": {
+      "initializing": "正在初始化…",
+      "initialize": "初始化",
+      "resetRebuild": "重置并重建"
+    },
+    "infoText": "将英雄和地图的 WAD 文件复制到替换资源缓存，为加载器提供一致的基础文件。未更改的文件会跳过。",
+    "leaguePathWarning": "请先在「路径设置」中设置英雄联盟路径。",
+    "toasts": {
+      "initSuccessTitle": "游戏文件已初始化",
+      "initSuccessMessage": "已复制 {{copied}} 个，已复用 {{skipped}} 个",
+      "initFailedTitle": "初始化失败",
+      "deleteSuccessTitle": "缓存已删除",
+      "deleteSuccessMessage": "游戏文件缓存已移除",
+      "deleteFailedTitle": "删除缓存失败",
+      "forensicsClean": "删除前已检查 {{wads}} 个缓存文件，未发现损坏。诊断快照已保存到日志文件夹。",
+      "forensicsDamaged": "删除前检查了 {{wads}} 个缓存文件，其中 {{damaged}} 个已损坏。诊断快照已保存到日志文件夹，请将其附在支持工单中。"
+    }
+  },
+  "backupStorage": {
+    "title": "备份存储",
+    "description": "Celestial 在修复或精简模组前保存的副本，可用于撤销这些更改。",
+    "totalSize": "总大小",
+    "backupCount": "备份",
+    "orphanedCount": "残留备份",
+    "orphanedSize": "残留备份大小",
+    "orphanedHint": "残留备份来自已删除的模组。",
+    "noBackups": "未找到备份",
+    "clearOrphaned": "清除残留备份",
+    "clearingOrphaned": "正在清除…",
+    "clearAll": "清除所有备份",
+    "clearingAll": "正在清除…",
+    "confirmClearAll": "删除所有备份？删除后无法再恢复模组。",
+    "toasts": {
+      "orphanedCleared": "已清除 {{count}} 份残留备份",
+      "orphanedClearedMessage": "已清除残留备份，释放了磁盘空间。",
+      "allCleared": "已清除 {{count}} 份备份",
+      "allClearedMessage": "所有修复备份均已移除",
+      "clearFailed": "清除备份失败"
+    }
+  },
+  "hashDatabase": {
+    "title": "哈希数据库",
+    "description": "只需下载一次（约 200 MB），帮助 Celestial 识别游戏文件。NoSkin 和部分修复功能需要此数据库。",
+    "status": "状态",
+    "downloaded": "已下载（{{size}}）",
+    "notDownloaded": "未下载",
+    "downloading": "正在下载…",
+    "redownload": "重新下载",
+    "download": "下载",
+    "deleting": "正在删除…",
+    "deleteButton": "删除",
+    "starting": "正在启动…",
+    "downloadFailed": "下载失败",
+    "toasts": {
+      "downloadSuccess": "哈希数据库已下载",
+      "downloadFailed": "下载失败",
+      "deleteSuccess": "哈希数据库已删除",
+      "deleteFailed": "删除失败"
+    }
+  },
+  "creatorHub": {
+    "title": "创作中心",
+    "description": "模组开发设置。",
+    "importDefaults": {
+      "title": "导入默认设置",
+      "description": "新导入模组的默认元数据。",
+      "creatorName": "作者名称",
+      "descriptionField": "描述",
+      "homeUrl": "主页网址",
+      "homeUrlPlaceholder": "https://...",
+      "heartUrl": "支持作者的链接（Heart URL）",
+      "heartUrlPlaceholder": "https://...",
+      "helper": "每次导入或创建模组时自动填入。"
+    },
+    "autoImageImport": {
+      "label": "自动导入图片",
+      "description": "使用项目文件夹中的图片作为模组封面。"
+    },
+    "includeInPatcher": {
+      "label": "加入主加载器",
+      "description": "将创作中心的项目与普通皮肤一起应用。"
+    },
+    "reloadBeforePatcher": {
+      "label": "启动加载器前重新加载模组",
+      "description": "应用补丁前重新加载创作中心的所有模组。"
+    },
+    "stripUnmodified": {
+      "label": "剔除未修改的资源",
+      "description": "排除与游戏原文件相同的文件，减小模组体积。"
+    },
+    "stripUnknown": {
+      "label": "剔除未知条目",
+      "description": "排除游戏无法识别的文件。这也可能移除你自己的自定义文件。",
+      "warningTitle": "警告",
+      "warningMessage": "移除游戏中不存在的 WAD 条目。构建结果将不再包含更改过路径的文件、新粒子和自定义贴图。仅当模组不含自定义资源时才应启用。",
+      "confirm": "仍要启用",
+      "cancel": "取消"
+    },
+    "crashWarning": {
+      "label": "游戏崩溃警告",
+      "description": "英雄联盟崩溃时显示弹出提示并发送通知。"
+    },
+    "hotkeys": {
+      "title": "全局快捷键",
+      "description": "在对局中也可使用这些快捷键。",
+      "reloadMods": {
+        "label": "重新加载模组",
+        "description": "关闭英雄联盟并重新加载模组，以便测试更改。"
+      },
+      "killLeague": {
+        "label": "强制关闭游戏",
+        "description": "强制关闭英雄联盟。"
+      },
+      "capturing": "按下单个按键或组合键…",
+      "noHotkeySet": "未设置快捷键",
+      "cancel": "取消",
+      "change": "更改",
+      "setHotkey": "设置快捷键",
+      "disable": "禁用",
+      "toastSet": "快捷键已设为 {{hotkey}}",
+      "toastCleared": "快捷键已清除",
+      "toastFailed": "无法注册快捷键。错误信息为 {{error}}"
+    },
+    "stopPatcherOnKill": {
+      "label": "强制关闭游戏时停止加载器",
+      "description": "使用强制关闭游戏的快捷键时，同时停止加载器。"
+    }
+  },
+  "sections": {
+    "patcher": "加载器",
+    "hotkeys": "快捷键",
+    "font": "字体",
+    "sound": "声音",
+    "corners": "圆角",
+    "creatorPreferences": "偏好设置"
+  },
+  "shell": {
+    "resetToDefault": "恢复默认",
+    "clearSearch": "清除搜索",
+    "noResults": "没有与「{{query}}」匹配的设置",
+    "groups": {
+      "app": "应用",
+      "game": "游戏与缓存",
+      "creator": "创作者"
+    },
+    "version": "Celestial v{{version}}",
+    "whatsNew": "更新内容",
+    "readMore": "展开详情",
+    "showLess": "收起",
+    "notRecommended": "不推荐。",
+    "noResultsHint": "请尝试更短的关键词，或直接跳到以下设置。"
+  },
+  "overlay": {
+    "gameIntegration": {
+      "title": "游戏集成",
+      "checking": "正在检查平台支持情况…",
+      "unavailable": "此平台暂不支持游戏内加载、浮窗和游戏快捷键。你仍可管理皮肤库和创作项目。"
+    },
+    "autoStart": {
+      "label": "自动启动",
+      "description": "进入选人阶段时自动启动加载器。"
+    },
+    "champSelectOverlay": {
+      "label": "选人浮窗",
+      "description": "在选人阶段将皮肤选择器显示在游戏客户端上方。"
+    },
+    "holdPatcher": {
+      "label": "等待资源就绪",
+      "description": "替换资源尚未准备好时，暂缓游戏启动。"
+    },
+    "killLeague": {
+      "label": "强制关闭游戏",
+      "description": "即使在对局中也能关闭英雄联盟的快捷键。"
+    },
+    "killLeagueStopsPatcher": {
+      "label": "强制关闭游戏时同时停止加载器",
+      "description": "使用此快捷键时同时停用皮肤。"
+    },
+    "killReconnect": {
+      "label": "关闭并重连",
+      "description": "重启英雄联盟并重新进入当前对局的快捷键。"
+    },
+    "killReconnectStopsPatcher": {
+      "label": "关闭并重连时同时停止加载器",
+      "description": "同时从头加载皮肤，需要更多时间。"
+    }
+  },
+  "macVersion": {
+    "title": "Mac 版有哪些不同",
+    "intro": "Mac 版 Celestial 支持浏览、下载、导入、整理和应用皮肤。以下功能目前仅在 Windows 上提供。",
+    "feedback": "希望 Mac 版加入其中某项功能？请告诉我们，以便优先安排。",
+    "different": "Mac 版有所不同",
+    "groups": {
+      "game": "游戏内工具",
+      "generators": "自动生成的模组",
+      "creator": "创作工具",
+      "repair": "修复与优化",
+      "imports": "导入",
+      "appearance": "外观",
+      "system": "系统"
+    },
+    "items": {
+      "champSelect": {
+        "label": "选人浮窗",
+        "description": "显示在游戏上方的皮肤选择器和状态提示。"
+      },
+      "autoStart": {
+        "label": "自动启动与等待资源就绪",
+        "description": "在 Mac 上，请在「已安装皮肤」页点击按钮手动应用皮肤。"
+      },
+      "randomizer": {
+        "label": "随机皮肤",
+        "description": "每局随机为你选择一款皮肤。"
+      },
+      "hotkeys": {
+        "label": "快捷键",
+        "description": "强制关闭游戏、关闭并重连，以及重新加载模组。"
+      },
+      "crashWarning": {
+        "label": "游戏崩溃警告",
+        "description": "当皮肤可能导致游戏崩溃时提醒你。"
+      },
+      "patchingOptions": {
+        "label": "加载选项",
+        "description": "快速加载和 WAD 排除列表。Mac 版仅支持一种加载方式。"
+      },
+      "noskin": {
+        "label": "NoSkin",
+        "description": "移除队友的皮肤，让你的自定义皮肤始终显示。"
+      },
+      "honorRecall": {
+        "label": "荣誉回城",
+        "description": "移除荣誉回城动画。"
+      },
+      "skinlite": {
+        "label": "SkinLite",
+        "description": "让同一模组适用于该英雄的所有皮肤。"
+      },
+      "creatorHub": {
+        "label": "创作中心",
+        "description": "项目、图层、路径重定向、资源工具以及从 Flint 实时重新加载。"
+      },
+      "upload": {
+        "label": "上传到 Divine",
+        "description": "直接从 Celestial 发布自己的皮肤。"
+      },
+      "repairTools": {
+        "label": "修复工具",
+        "description": "对因游戏更新而失效的皮肤执行快速、深度或批量修复。"
+      },
+      "importFixes": {
+        "label": "导入时修复",
+        "description": "添加皮肤时自动修复贴图、配音、装备、特效和血条。"
+      },
+      "optimize": {
+        "label": "优化导入的模组",
+        "description": "移除皮肤不需要的文件。"
+      },
+      "gameChecks": {
+        "label": "游戏兼容性检查",
+        "description": "Mac 版可检查皮肤的构建是否正确，暂时无法判断它是否兼容当前游戏版本。"
+      },
+      "rawImports": {
+        "label": "导入原始 WAD 和文件夹",
+        "description": "Mac 版可导入 .fantome、.modpkg 和 .zip 皮肤包，不支持未打包的文件夹和 .wad.client 文件。"
+      },
+      "cslol": {
+        "label": "从 CSLOL 导入",
+        "description": "从 cslol-manager 迁移皮肤库。"
+      },
+      "customFonts": {
+        "label": "自定义字体",
+        "description": "Mac 版使用内置字体。"
+      },
+      "themePresets": {
+        "label": "主题预设",
+        "description": "将完整的外观设置保存为文件，以便分享或加载。"
+      },
+      "animated": {
+        "label": "动态壁纸与背景特效",
+        "description": "Mac 版支持静态图片壁纸。"
+      },
+      "glass": {
+        "label": "玻璃与模糊效果",
+        "description": "壁纸模糊、毛玻璃效果以及 Windows 的亚克力和云母背景。"
+      },
+      "windowControls": {
+        "label": "窗口按钮样式",
+        "description": "Mac 版沿用系统的关闭、最小化和缩放按钮。"
+      },
+      "discord": {
+        "label": "Discord 丰富状态",
+        "description": "在 Discord 个人资料中显示 Celestial。"
+      },
+      "autostart": {
+        "label": "开机启动",
+        "description": "登录系统时 Celestial 不会自动打开。"
+      },
+      "tray": {
+        "label": "最小化到系统托盘",
+        "description": "Celestial 会保留在程序坞中。点击图标即可重新显示窗口。"
+      },
+      "overlayCache": {
+        "label": "替换资源缓存",
+        "description": "Windows 版通过这项缓存加快皮肤准备速度。Mac 版不使用此缓存。"
+      }
+    }
+  }
+}

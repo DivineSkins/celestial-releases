@@ -1,0 +1,56 @@
+{
+  "hero": {
+    "badge": {
+      "member": "會員",
+      "premium": "高階會員"
+    },
+    "title": "Divine",
+    "titleAccent": "+",
+    "subscribedDescription": "歡迎回來{{name}}。所有會員權益均已開放。",
+    "subscribedDescriptionSeparator": "，",
+    "perks": {
+      "noAds": "全平台無廣告",
+      "directInstalls": "透過啟動器直接安裝",
+      "supportCreators": "訂閱費用直接支援創作者",
+      "earlyAccess": "搶先體驗新功能"
+    },
+    "manageSubscription": "管理訂閱",
+    "price": "每月 4.99 美元",
+    "unsubscribedDescription": "• 無廣告\n• 啟動器內直接安裝\n• 費用直接支援創作者",
+    "upgrade": "升級"
+  },
+  "recentSkins": {
+    "title": "最近安裝",
+    "empty": "還沒有安裝造型",
+    "viewAll": "檢視全部",
+    "unknownAuthor": "未知"
+  },
+  "quickStats": {
+    "title": "概覽",
+    "totalSkins": "造型總數",
+    "active": "已啟用",
+    "profiles": "設定檔",
+    "launcherTime": "啟動器使用時間",
+    "playTime": "遊戲時間",
+    "leaguePath": "遊戲路徑",
+    "leaguePathSet": "已設定",
+    "leaguePathNotSet": "未設定"
+  },
+  "activeMods": {
+    "title": "已啟用模組",
+    "empty": "沒有啟用的模組",
+    "badge": "已啟用",
+    "unknownChampion": "自訂"
+  },
+  "sidebar": {
+    "signIn": "登入",
+    "signInSubtext": "使用所有功能",
+    "divinePlusBadge": "DIVINE+",
+    "friendsOnline": "線上好友",
+    "friendsAll": "全部",
+    "friendsSignInPrompt": "登入後檢視好友",
+    "parties": "小隊",
+    "partiesSignInPrompt": "登入後加入小隊",
+    "inDevelopment": "開發中"
+  }
+}

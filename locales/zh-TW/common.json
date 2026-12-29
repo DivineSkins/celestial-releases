@@ -1,0 +1,199 @@
+{
+  "actions": {
+    "save": "儲存",
+    "cancel": "取消",
+    "confirm": "確認",
+    "delete": "刪除",
+    "close": "關閉",
+    "back": "返回",
+    "next": "下一步",
+    "search": "搜尋",
+    "retry": "再試一次"
+  },
+  "status": {
+    "loading": "正在載入…",
+    "error": "出錯了",
+    "success": "成功",
+    "noResults": "未找到結果"
+  },
+  "nav": {
+    "home": "首頁",
+    "installedSkins": "已安裝造型",
+    "browseSkins": "瀏覽造型",
+    "browseStore": "瀏覽商店",
+    "creatorHub": "創作中心",
+    "community": "社群",
+    "settings": "設定"
+  },
+  "titlebar": {
+    "appName": "Celestial",
+    "signIn": "登入",
+    "signOut": "登出",
+    "divinePlusBadge": "Divine+",
+    "minimize": "最小化",
+    "fullscreen": "全螢幕",
+    "close": "關閉",
+    "notifications": "通知"
+  },
+  "download": {
+    "fetchingUrl": "正在準備…",
+    "downloading": "正在下載…",
+    "extracting": "正在解壓…",
+    "registering": "正在安裝…",
+    "optimizing": "正在最佳化…",
+    "complete": "已安裝"
+  },
+  "statusBar": {
+    "version": "v1.0.0",
+    "ready": "就緒"
+  },
+  "community": {
+    "commonIssues": "常見問題排解",
+    "faq": "常見問答",
+    "getHelpOnDiscord": "在 Discord 上求助",
+    "suggestFeature": "建議新功能",
+    "patchNotes": "更新公告",
+    "browseMods": "瀏覽模組",
+    "instagram": "Instagram",
+    "discord": "Discord",
+    "youtube": "YouTube",
+    "tiktok": "TikTok",
+    "version": "v{{version}}"
+  },
+  "notifications": {
+    "title": "通知",
+    "markAllRead": "全部標為已讀",
+    "clearAll": "全部清除",
+    "empty": "暫無通知",
+    "time": {
+      "justNow": "剛剛",
+      "minutesAgo": "{{count}} 分鐘前",
+      "hoursAgo": "{{count}} 小時前",
+      "daysAgo": "{{count}} 天前"
+    }
+  },
+  "releases": {
+    "whatsNew": "更新內容",
+    "whatsNewTitle": "{{name}} 的更新內容",
+    "version": "版本 {{version}}",
+    "notes": "說明",
+    "tags": {
+      "added": "新增",
+      "fixed": "修復",
+      "changed": "變更",
+      "removed": "移除",
+      "improved": "改進"
+    }
+  },
+  "toasts": {
+    "skinInstalled": "造型已安裝",
+    "skinAddedToLibrary": "已將「{{name}}」新增到造型庫。",
+    "skinInstallFailed": "安裝失敗",
+    "batchInstallStarted": "正在安裝 {{total}} 個模組",
+    "batchInstallStartedMessage": "正在下載你在網站上選擇的模組，可在這裡檢視進度。",
+    "batchInstallDoneMessage": "已安裝 {{completed}} 個模組，共 {{total}} 個。",
+    "batchInstallDoneFailures": "已安裝 {{completed}} 個，{{failed}} 個失敗。請檢視記錄檔或從網站再試一次。",
+    "skinUpdated": "造型已更新",
+    "skinUpdatedMessage": "「{{name}}」已更新到最新版本。",
+    "modUpdatedTo": "已更新到 {{version}}",
+    "modUpdatedMessage": "「{{name}}」已自動更新。",
+    "killLeague": "強制關閉遊戲",
+    "killLeagueFailed": "強制關閉遊戲失敗",
+    "leagueClosedRebuilding": "遊戲已關閉，正在重建替換資源…",
+    "reloadingMods": "正在重新載入模組…",
+    "patcherFailed": "載入器執行失敗",
+    "reconnecting": "正在重新連線至對戰…",
+    "reconnectFailed": "重新連線失敗",
+    "noskinOutdated": "NoSkin 已過期",
+    "noskinOutdatedMessage": "遊戲檔案已更改，請點選「停用造型」重新產生",
+    "noskinNeedsUpdate": "NoSkin 需要更新",
+    "noskinNeedsUpdateMessage": "英雄聯盟已更新。請重新產生 NoSkin，以免遊戲當機。",
+    "noskinUpdate": "更新",
+    "backupCacheLarge": "備份快取佔用較多空間",
+    "backupCacheLargeMessage": "模組備份已佔用 {{size}} GB 磁碟空間。",
+    "backupCacheAction": "管理",
+    "batchSkippedAdult_one": "已略過 1 個僅限成人的模組。",
+    "batchSkippedAdult_other": "已略過 {{count}} 個僅限成人的模組。"
+  },
+  "adultGate": {
+    "title_one": "成人模組（18+）",
+    "title_other": "成人模組（18+）",
+    "loginRequired_one": "此模組僅限成人。請登入並確認已滿 18 歲後再下載。",
+    "loginRequired_other": "這些模組僅限成人。請登入並確認已滿 18 歲後再下載。",
+    "confirmationRequired_one": "此模組僅限成人。請確認已滿 18 歲後再下載。",
+    "confirmationRequired_other": "這些模組僅限成人。請確認已滿 18 歲後再下載。",
+    "signIn": "登入",
+    "confirm": "我已滿 18 歲",
+    "cancel": "取消",
+    "updatesHeld_one": "1 個成人模組有更新",
+    "updatesHeld_other": "{{count}} 個成人模組有更新",
+    "update": "更新",
+    "retryPartial": "共 {{total}} 個模組，已安裝 {{completed}} 個，{{failed}} 個失敗。"
+  },
+  "auth": {
+    "welcomeBack": "歡迎回來",
+    "signInSubtitle": "請輸入帳號資訊登入。",
+    "emailLabel": "電子郵件",
+    "passwordLabel": "密碼",
+    "signInButton": "登入",
+    "signingIn": "正在登入…",
+    "orContinueWith": "或使用以下方式登入",
+    "google": "Google",
+    "discord": "Discord",
+    "noAccount": "還沒有帳號嗎？",
+    "signUp": "註冊",
+    "errors": {
+      "emptyFields": "請輸入電子郵件和密碼。",
+      "networkError": "無法連線伺服器。你仍可離線使用啟動器。如問題持續，請前往 Discord 檢視最新訊息。",
+      "genericError": "發生意外錯誤，請稍後再試一次。"
+    }
+  },
+  "selection": {
+    "enter": "選取",
+    "exit": "結束選取",
+    "selectedCount_one": "已選擇 {{count}} 項",
+    "selectedCount_other": "已選擇 {{count}} 項",
+    "selectAll": "全選（{{count}}）",
+    "clear": "清除",
+    "enable": "啟用",
+    "disable": "停用",
+    "moveTo": "移至",
+    "newFolder": "新增資料夾…",
+    "newFolderPlaceholder": "資料夾名稱",
+    "removeFromFolder": "移出資料夾",
+    "export": "匯出",
+    "exporting": "正在匯出 {{completed}}/{{total}}",
+    "delete": "刪除",
+    "deleteBlockedBuilding": "請等待替換資源建置完成",
+    "hotkeys": "按 Esc 退出 · Ctrl+A 全選 · Delete 刪除",
+    "toasts": {
+      "enabled_one": "已啟用 {{count}} 款造型",
+      "enabled_other": "已啟用 {{count}} 款造型",
+      "disabled_one": "已停用 {{count}} 款造型",
+      "disabled_other": "已停用 {{count}} 款造型",
+      "moved_one": "已移動 {{count}} 款造型",
+      "moved_other": "已移動 {{count}} 款造型",
+      "deleted_one": "已刪除 {{count}} 款造型",
+      "deleted_other": "已刪除 {{count}} 款造型",
+      "deletedWithFailures": "已刪除 {{deleted}} 項 · {{failed}} 項失敗",
+      "fileInUse": "部分檔案正被其他程式使用。請關閉相應程式後再試一次。",
+      "actionFailed": "操作失敗",
+      "createFolderFailed": "建立資料夾失敗",
+      "skippedBroken_one": "已略過 {{count}} 款可能導致遊戲當機的造型。請在造型卡片上單獨啟用以檢視原因。",
+      "skippedBroken_other": "已略過 {{count}} 款可能導致遊戲當機的造型。請在造型卡片上單獨啟用以檢視原因。",
+      "conflictsTitle_one": "有 {{count}} 款造型與已啟用的其他造型衝突",
+      "conflictsTitle_other": "有 {{count}} 款造型與已啟用的其他造型衝突",
+      "conflictsMessage": "每個遊戲檔案只能套用一款造型。涉及的造型有 {{names}}"
+    }
+  },
+  "macBeta": {
+    "title": "Mac 版 Celestial 正在測試中",
+    "lead": "Mac 版剛剛推出。",
+    "body": "它的工作方式與 Windows 版基本相同，預計不會有重大問題，但測試還不夠充分。",
+    "features": "部分 Windows 功能暫未在 Mac 上提供。完整清單見「設定」中的「Mac 與 Windows 的區別」。",
+    "risk": "自訂造型僅改變本機顯示的外觀。它們仍屬第三方模組，測試版無法保證帳號安全。繼續使用即表示你接受相關風險，包括可能被封號。",
+    "help": "發現異常？請到 Discord 告訴我們。",
+    "accept": "接受並繼續",
+    "quit": "退出 Celestial"
+  }
+}

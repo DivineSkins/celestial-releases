@@ -1,0 +1,99 @@
+{
+  "page": {
+    "title": "诊断",
+    "lastRun": "· 上次运行于 {{time}}",
+    "copy": "复制",
+    "copyTitle": "复制报告",
+    "rerun": "重新运行",
+    "running": "运行中",
+    "intro": "查找皮肤应用缓慢或加载失败的原因。只有在你点击按钮并通过用户账户控制（UAC）确认后，Celestial 才会执行更改。",
+    "failed": "诊断失败。错误信息为 {{error}}",
+    "attribution": "诊断界面设计与逻辑参考自"
+  },
+  "counts": {
+    "issues": "问题",
+    "warnings": "警告",
+    "passing": "通过",
+    "info": "信息"
+  },
+  "severity": {
+    "ok": "确定",
+    "info": "信息",
+    "warn": "警告",
+    "bad": "异常"
+  },
+  "categories": {
+    "system": {
+      "title": "系统",
+      "description": "Windows 版本、UAC、长路径支持"
+    },
+    "manager": {
+      "title": "Celestial",
+      "description": "启动器权限及冲突的兼容性标志"
+    },
+    "league": {
+      "title": "英雄联盟安装情况",
+      "description": "安装路径、写入权限、兼容性标志"
+    },
+    "patcher": {
+      "title": "加载器",
+      "description": "DLL 文件是否存在及锁定状态"
+    },
+    "storage": {
+      "title": "模组存储",
+      "description": "存储路径、可用空间"
+    }
+  },
+  "check": {
+    "copy": "复制",
+    "fixCommandLabel": "修复命令（以管理员身份运行）",
+    "openElevatedTerminal": "打开管理员终端"
+  },
+  "adminModal": {
+    "title": "英雄联盟正以管理员身份运行",
+    "subtitle": "解决此问题后才能应用皮肤",
+    "body": "英雄联盟以管理员身份运行，而 Celestial 使用普通权限，导致游戏内无法加载皮肤。",
+    "recommendedLabel": "推荐做法",
+    "recommended": "运行诊断。此问题通常与游戏残留的「以管理员身份运行」兼容性选项有关。诊断会检测此设置并提供修复命令。",
+    "alternative": "也可以关闭「以管理员身份运行」后重启游戏。通常无需管理员权限。请检查本次会话中 Celestial 与游戏的权限是否一致。",
+    "close": "关闭",
+    "restartAsAdmin": "以管理员身份重启",
+    "restarting": "正在重启…",
+    "runDiagnostics": "运行诊断"
+  },
+  "installMismatch": {
+    "title": "当前运行的游戏来自另一个安装目录",
+    "subtitle": "为一个安装目录构建的模组可能导致另一个目录中的游戏启动时崩溃。",
+    "gameRunsFrom": "正在运行的游戏来自",
+    "celestialUses": "Celestial 当前使用的安装目录",
+    "explainer": "模组使用第二个目录的文件构建。从第一个目录启动的游戏会加载两套不一致的文件，随后直接退出，不显示错误。",
+    "keep": "保留 {{patchline}}",
+    "switch": "切换到此安装目录",
+    "switching": "正在切换…",
+    "switchedTitle": "已切换英雄联盟安装目录",
+    "switchFailedTitle": "无法切换安装目录",
+    "rebuildFailedTitle": "已切换，但原缓存仍在",
+    "rebuildFailedBody": "启动加载器前请先在设置中清除缓存。",
+    "patchlineLive": "正式服",
+    "patchlinePbe": "测试服（PBE）"
+  },
+  "patcherIntegrityModal": {
+    "title": "Celestial 文件已损坏",
+    "subtitle": "重新安装前可能无法应用皮肤",
+    "bodyMissing": "一个或多个加载器文件缺失，可能已被安全软件移除或隔离。",
+    "bodyHashMismatch": "Celestial 文件已过期或损坏，通常是因为更新中断。",
+    "filesHeading": "加载器文件",
+    "statusPresent": "存在",
+    "statusMissing": "缺失",
+    "statusCorrupted": "已损坏",
+    "fixHeading": "如何解决并避免再次发生",
+    "fixStep1": "打开「Windows 安全中心」→「病毒和威胁防护」→「保护历史记录」，查看与 Celestial 文件有关的记录。",
+    "fixStep2": "请核对文件来源和安全警告详情。若无法确认文件安全，请保持隔离并联系支持人员。",
+    "fixStep3": "如果文件仍然缺失，请先确认安装包来源与数字签名，再重新安装 Celestial。",
+    "recommended": "如果安全软件反复移除这些文件，请将检测结果提供给支持人员核查。",
+    "discordHelp": "仍未解决？请到我们的 Discord 求助",
+    "reinstall": "重新安装 Celestial",
+    "runDiagnostics": "运行诊断",
+    "close": "关闭"
+  }
+}

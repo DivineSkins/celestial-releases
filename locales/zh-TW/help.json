@@ -1,0 +1,148 @@
+{
+  "modal": {
+    "title": "幫助中心",
+    "subtitle": "請選擇一個問題",
+    "close": "關閉幫助中心",
+    "anythingElse": "還有其他需要幫助的地方嗎？",
+    "browseIntro": "按類別瀏覽主題，點選問題即可檢視答案。",
+    "back": "返回",
+    "home": "首頁"
+  },
+  "faq": {
+    "categories": {
+      "crashes": "遊戲當機",
+      "mods-not-working": "模組不生效",
+      "patcher-problems": "載入器問題",
+      "setup": "設定與安裝",
+      "league-client": "遊戲使用者端與選角",
+      "account": "帳號與訂閱",
+      "general": "一般"
+    },
+    "questions": {
+      "why-does-my-game-crash": {
+        "label": "遊戲為什麼會當機？",
+        "answer": "遊戲當機通常與某一個異常模組有關。模組本身可能有問題，也可能在遊戲更新後突然失效。\n\n最快的辦法是使用[當機疑難排解精靈](action:open-debug-crash)，逐步測試並找出有問題的模組。\n\n也可以手動排查。先停用一半模組並啟動遊戲，再將仍會引發當機的那一組分成兩半，直到只剩一個。詳見**什麼是二分排查法？**\n\n找到異常模組後，先試試[修復](action:open-library)，不必急著刪除。在該模組的卡片上按右鍵，選擇**修復**。只修復這個模組即可。\n\n如果仍然當機，或無法定位到具體模組，請[清除快取](action:open-clear-cache)後再試一次。這會重新增置所有修改過的檔案，清除損壞的資料。"
+      },
+      "crash-half-half": {
+        "label": "什麼是二分排查法？",
+        "answer": "二分排查法能從大量模組中快速找出一個有問題的模組。\n\n- 停用目前已啟用模組的一半，啟動英雄聯盟。\n- 如果遊戲仍然當機，問題就在還啟用的那一半。否則，問題就在剛剛停用的那一半。\n- 繼續將有問題的那一組對半分，直到只剩一個模組。\n\n也可以使用[當機疑難排解精靈](action:open-debug-crash)自動排查。"
+      },
+      "crash-wizard-how": {
+        "label": "精靈如何排查？",
+        "answer": "精靈會用二分法排查。它會停用一半模組，請你啟動遊戲，再根據是否當機縮小排查範圍。\n\n結束後會恢復原來的設定，你可以隨時取消。點選[當機疑難排解精靈](action:open-debug-crash)開始。"
+      },
+      "crash-works-on-other-launchers": {
+        "label": "模組在其他啟動器中正常，在這裡卻導致當機",
+        "answer": "請在設定中[清除快取](action:open-clear-cache)後再試一次。\n\n如果仍然無效或問題再次出現，請到我們的 [Discord](action:open-discord-support) 提交客服單，附上**記錄檔**、模組的 **`.fantome`** 檔案和其他相關資訊，幫助我們查明原因。"
+      },
+      "crash-after-patch": {
+        "label": "遊戲更新後開始當機",
+        "answer": "Riot 大約每兩週更新一次英雄聯盟，適配上一版本的模組可能因此失效。作者通常會在一天內釋出修復。\n\n在等待期間，可以執行[當機疑難排解精靈](action:open-debug-crash)找出不相容的模組，或[清除快取](action:open-clear-cache)後再試一次。"
+      },
+      "crash-specific-champ": {
+        "label": "只有使用特定英雄時才會當機",
+        "answer": "通常是該英雄的一個模組出現了問題。請開啟[造型庫](action:open-library)，按英雄名稱篩選並停用該英雄的全部模組。\n\n如果遊戲恢復正常，請逐一重新啟用模組。再次當機前最後啟用的那個模組很可能就是原因。\n\n刪除之前，可以在該模組的卡片上按右鍵，選擇**修復**。只修復這一個模組即可。雖然未必能解決問題，但值得一試。"
+      },
+      "crash-still-stuck": {
+        "label": "嘗試以上方法後仍然當機",
+        "answer": "請在設定中[清除快取](action:open-clear-cache)後再試一次。\n\n如果仍然無效或問題再次出現，請到我們的 [Discord](action:open-discord-support) 提交客服單，附上**記錄檔**、模組的 **`.fantome`** 檔案和其他相關資訊。如果方便，請先用另一個啟動器測試同一模組，以便判斷問題出在模組還是啟動器。"
+      },
+      "mod-doesnt-appear-in-game": {
+        "label": "已啟用模組，遊戲裡卻看不到",
+        "answer": "請逐項檢查。\n\n- 確認遊戲沒有執行，然後開啟[診斷](action:open-diagnostic)頁面並執行檢查。\n- 檢查造型欄位。多數模組只覆蓋預設造型。如果選角時選擇了其他造型，請為此模組啟用 **SkinLite**。\n- 檢查目前設定檔是否已啟用該模組。在[造型庫](action:open-library)中開啟相應開關，然後重新套用。"
+      },
+      "mods-overlapping": {
+        "label": "同一英雄的兩個模組發生衝突",
+        "answer": "[造型庫](action:open-library)中位置靠前的模組優先。拖動模組即可調整順序。\n\n通常只有修改了相同檔案的模組才會衝突，例如兩者都替換模型。如果一個只改特效，另一個只改模型，通常可以同時生效。"
+      },
+      "skin-mid-game": {
+        "label": "對戰中切換造型沒有生效",
+        "answer": "英雄選擇階段鎖定英雄時就會載入造型。遊戲開始後再開關模組不會改變目前對戰的外觀。\n\n如果開局前已啟用造型卻仍未生效，可能是載入器錯過了載入時機。請停止載入器，[清除快取](action:open-clear-cache)後重新啟動載入器，再重新連線至對戰。"
+      },
+      "works-in-cslol-but-not-us": {
+        "label": "模組在 CSLoL 中生效，在 Celestial 中卻不生效",
+        "answer": "如果某個模組在 CSLoL 或其他啟動器中正常，在這裡卻無法使用，請到我們的 [Discord](action:open-discord-support) 提交客服單，附上記錄檔和相關遊戲檔案，方便我們調查。"
+      },
+      "mod-import-failed": {
+        "label": "匯入模組失敗",
+        "answer": "如果匯入失敗，請到我們的 [Discord](action:open-discord-support) 提交客服單並附上模組檔案，以便排查。"
+      },
+      "patcher-start-fails": {
+        "label": "載入器啟動失敗或沒有反應",
+        "answer": "請停止載入器，[清除快取](action:open-clear-cache)後重新啟動載入器。這通常能解決啟動時沒有反應的問題。\n\n如果仍無法啟動，請檢查 Celestial 的執行權限，並在[設定](action:open-settings)中確認英雄聯盟路徑正確。"
+      },
+      "patcher-button-greyed": {
+        "label": "啟動載入器按鈕呈灰色",
+        "answer": "還沒有啟用任何造型。請開啟[造型庫](action:open-library)，啟用至少一個模組。只要有可載入的內容，就可以點選啟動按鈕。"
+      },
+      "patcher-modify-error": {
+        "label": "「修改模組前請先停止載入器」",
+        "answer": "開啟載入器面板並點選**停止**，修改造型庫後再次點選**啟動**。切換設定檔時也一樣。"
+      },
+      "league-path-not-detected": {
+        "label": "Celestial 找不到英雄聯盟安裝目錄",
+        "answer": "開啟[設定](action:open-settings)，進入**路徑設定**，手動選擇包含 `LeagueClient.exe` 和 `Game` 子資料夾的英雄聯盟目錄。\n\n如果無法選中，可能是目錄不對。請嘗試上一層或下一層目錄。"
+      },
+      "mod-storage-path": {
+        "label": "模組應該存放在哪裡？",
+        "answer": "大多數情況下使用預設位置即可。若想移到其他位置，例如空間更大的磁碟，請在[設定](action:open-settings)的**路徑設定**中選擇空資料夾。\n\n請避開 OneDrive、Dropbox 等同步資料夾，背景同步可能損壞快取。"
+      },
+      "defender-flagged": {
+        "label": "Windows Defender 標記了安裝程式",
+        "answer": "安全軟體有時會對遊戲模組載入器發出警告。請先核對下載來源、數位簽章和具體偵測結果，勿直接認定為誤報。\n\n如果 SmartScreen 顯示警告，請保留防護設定並聯絡開發者。也可以向 Microsoft 提交**疑似誤報**供其核查。"
+      },
+      "overlay-not-showing": {
+        "label": "選角時沒有顯示浮動視窗",
+        "answer": "只有[造型庫](action:open-library)裡至少有一款適用於已鎖定英雄的造型時，才會顯示浮動視窗。"
+      },
+      "skin-preview-missing": {
+        "label": "造型預覽無法載入",
+        "answer": "首次檢視造型時會從內容分發網路（CDN）獲取預覽圖。如果沒有顯示，請檢查網路連線，並嘗試[清除快取](action:open-clear-cache)以重新下載。"
+      },
+      "auto-skin-per-champ": {
+        "label": "能為每個英雄自動套用指定造型嗎？",
+        "answer": "可以。在[造型庫](action:open-library)裡啟用該英雄要使用的模組，並確保它在該英雄的所有模組中優先順序最高。每次鎖定該英雄時，載入器都會套用它。"
+      },
+      "lcu-disconnected": {
+        "label": "「遊戲使用者端已斷開連線」",
+        "answer": "從系統匣完全退出遊戲使用者端，等待幾秒後重新開啟。如果仍提示斷開連線，請在[設定](action:open-settings)中檢查遊戲路徑。"
+      },
+      "cant-log-in": {
+        "label": "無法登入",
+        "answer": "大多數情況下，問題與網路連線或 DNS 有關，帳號本身未必有異常。\n\n可以安裝免費的 [Cloudflare WARP](action:open-cloudflare-warp)，或連線 VPN 後再次嘗試登入。"
+      },
+      "reset-password": {
+        "label": "重置密碼",
+        "answer": "請在網站上重置密碼。前往 **divineskins.gg**，點選**登入 → 忘記密碼**，按郵件中的連結操作，再用新密碼登入啟動器。"
+      },
+      "divine-plus": {
+        "label": "Divine+ 有哪些權益？",
+        "answer": "**Divine+** 是付費會員服務，提供商店高階造型、更快的下載速度、新功能搶先體驗和啟動器內的會員徽章。\n\n所有核心模組功能仍然免費。你可以按需訂閱 Divine+，並在 **divineskins.gg** 管理訂閱。"
+      },
+      "subscription-not-applied": {
+        "label": "已經訂閱，啟動器仍顯示免費版",
+        "answer": "從標題列選單登出，再重新登入以重新整理訂閱狀態。\n\n如果仍顯示免費版，請在 **divineskins.gg** 確認訂閱有效，且啟動器登入信箱與訂閱信箱一致。若兩者都正確，請到 [Discord](action:open-discord-support) 提交客服單。"
+      },
+      "change-language": {
+        "label": "如何切換語言？",
+        "answer": "開啟[設定](action:open-settings)，在**一般**中選擇顯示語言。可選語言包括簡體中文、繁體中文、英語、德語、西班牙語、法語、波蘭語、葡萄牙語（巴西）、俄語、土耳其語和越南語。\n\n切換後立即生效，無需重新啟動。"
+      },
+      "theme": {
+        "label": "更換主題或使用淺色模式",
+        "answer": "開啟[設定](action:open-settings) → **外觀**，可選擇深色、淺色、玻璃和極簡主題。還可以為各主題單獨設定強調色和背景圖片。"
+      },
+      "start-with-windows": {
+        "label": "隨 Windows 啟動 Celestial",
+        "answer": "開啟[設定](action:open-settings)，在一般設定中啟用**開機啟動**。同時開啟**最小化到系統匣**，隨時點選圖示即可開啟載入器。"
+      },
+      "minimize-to-tray": {
+        "label": "最小化到系統匣",
+        "answer": "在[設定](action:open-settings)中啟用**最小化到系統匣**。關閉視窗後 Celestial 會繼續在系統匣中執行，雙擊圖示即可重新開啟。"
+      },
+      "where-are-logs": {
+        "label": "記錄檔在哪裡？",
+        "answer": "開啟[設定](action:open-settings) → 一般 → 疑難排解 → **開啟記錄檔資料夾**。在 [Discord](action:open-discord-support) 回報問題時，請附上最新的 `.log` 檔案。"
+      }
+    }
+  }
+}

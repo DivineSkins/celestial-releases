@@ -1,0 +1,20 @@
+{
+  "start": "啟動",
+  "stop": "停止",
+  "status": {
+    "idle": "就緒",
+    "starting": "正在啟動…",
+    "running": "執行中",
+    "stopping": "正在停止…"
+  },
+  "overlay": {
+    "indexing": "正在為遊戲檔案建立索引…",
+    "collecting": "正在收集模組…",
+    "patching": "正在套用修補程式…",
+    "strings": "正在處理文字…",
+    "complete": "完成"
+  },
+  "errors": {
+    "startFailed": "載入器啟動失敗"
+  }
+}

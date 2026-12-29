@@ -1,0 +1,56 @@
+{
+  "hero": {
+    "badge": {
+      "member": "会员",
+      "premium": "高级会员"
+    },
+    "title": "Divine",
+    "titleAccent": "+",
+    "subscribedDescription": "欢迎回来{{name}}。所有会员权益均已开放。",
+    "subscribedDescriptionSeparator": "，",
+    "perks": {
+      "noAds": "全平台无广告",
+      "directInstalls": "通过启动器直接安装",
+      "supportCreators": "订阅费用直接支持创作者",
+      "earlyAccess": "抢先体验新功能"
+    },
+    "manageSubscription": "管理订阅",
+    "price": "每月 4.99 美元",
+    "unsubscribedDescription": "• 无广告\n• 启动器内直接安装\n• 费用直接支持创作者",
+    "upgrade": "升级"
+  },
+  "recentSkins": {
+    "title": "最近安装",
+    "empty": "还没有安装皮肤",
+    "viewAll": "查看全部",
+    "unknownAuthor": "未知"
+  },
+  "quickStats": {
+    "title": "概览",
+    "totalSkins": "皮肤总数",
+    "active": "已启用",
+    "profiles": "配置方案",
+    "launcherTime": "启动器使用时长",
+    "playTime": "游戏时长",
+    "leaguePath": "游戏路径",
+    "leaguePathSet": "已设置",
+    "leaguePathNotSet": "未设置"
+  },
+  "activeMods": {
+    "title": "已启用模组",
+    "empty": "没有启用的模组",
+    "badge": "已启用",
+    "unknownChampion": "自定义"
+  },
+  "sidebar": {
+    "signIn": "登录",
+    "signInSubtext": "使用全部功能",
+    "divinePlusBadge": "DIVINE+",
+    "friendsOnline": "在线好友",
+    "friendsAll": "全部",
+    "friendsSignInPrompt": "登录后查看好友",
+    "parties": "小队",
+    "partiesSignInPrompt": "登录后加入小队",
+    "inDevelopment": "开发中"
+  }
+}
